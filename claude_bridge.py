@@ -1808,6 +1808,25 @@ BLANK = '<meta name="hl-blank" content="1">'
 GAP = 24
 
 
+def remember_template():
+    """Save the template's code in Backups/ unless a saved copy already has it. Every lab is made from, or upgraded to,
+    the template, so this keeps a copy of each state a lab can carry and the upgrader can always find it."""
+    template = (HERE / DEFAULT_PAGE).read_text(encoding="utf-8")
+    folder = HERE / "Backups"
+    code = code_of(template)
+    for p in folder.rglob("*Template*.html"):
+        t = p.read_text(encoding="utf-8")
+        if locate_data(t) and code_of(t) == code:
+            return
+    folder.mkdir(parents=True, exist_ok=True)
+    copy = folder / f"HTML Lab Template saved {time.strftime('%Y-%m-%d %H%M%S')}.html"
+    n = 2
+    while copy.exists():
+        copy = folder / f"HTML Lab Template saved {time.strftime('%Y-%m-%d %H%M%S')} ({n}).html"
+        n += 1
+    copy.write_text(template, encoding="utf-8")
+
+
 def new_lab(name):
     """A blank project lab made from the current template."""
     target = Path(name).expanduser().resolve()
@@ -1819,6 +1838,11 @@ def new_lab(name):
     found, end, _ = locate_data(s)
     s = s[:found.start(2)] + found.group(3) + s[end:]
     s = s.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + BLANK, 1)
+    # The template's own copy of the key can be out of date; a lab needs the current one.
+    s, stamped = KEY_META.subn(lambda m: f'<meta name="hl-file-key" content="{load_file_key()}">', s, count=1)
+    if not stamped:
+        sys.exit("The template has no hl-file-key tag, so the lab would be locked out of the bridge. No lab was made.")
+    remember_template()
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(s, encoding="utf-8")
     return target
@@ -2250,6 +2274,7 @@ def upgrade_lab(name, write=False):
         count = sum(q.get("kind") == "design" for pg in state["pages"] for q in pg["pieces"]) if state else 0
         if not write:
             return f"CAN UPGRADE {target}: {count} designs would be kept. Nothing was written."
+        remember_template()
         keep = BACKUPS / "upgrades"
         keep.mkdir(mode=0o700, parents=True, exist_ok=True)
         copy = keep / f"{target.stem} {time.strftime('%Y-%m-%d %H%M%S')}.html"

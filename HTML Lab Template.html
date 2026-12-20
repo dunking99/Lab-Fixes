@@ -1,4 +1,4 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="hl-format" content="blocks"><meta name="hl-version" content="52"><meta name="hl-lines" content="1"><meta name="bridge-token" content="__BRIDGE_TOKEN__"><meta name="hl-file-key" content="placeholder-key-temporary">
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="hl-format" content="blocks"><meta name="hl-version" content="96"><meta name="hl-lines" content="1"><meta name="bridge-token" content="__BRIDGE_TOKEN__"><meta name="hl-file-key" content="placeholder-key-temporary">
 <!-- This lab's designs. Written by the Claude bridge each time they change; "<" is stored as \u003c. -->
 <script type="application/json" id="hl-project"></script>
 <style>
@@ -307,6 +307,45 @@ body { background: var(--page); color: var(--ink); -webkit-font-smoothing: antia
 .hl-sws{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:4px 0}
 .hl-sw{height:30px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(24,34,45,.22);cursor:pointer}
 .hl-sw[aria-pressed="true"]{outline:2px solid var(--blue);outline-offset:2px}
+.hl-sty{display:flex;flex-direction:column;gap:12px}
+.hl-sty-h{display:flex;align-items:center;gap:6px}
+.hl-sty-hl{flex:1;min-width:0}
+.hl-sty-hl b{display:block;font-size:13px;line-height:1.2}
+.hl-sty-hl span{display:block;margin-top:2px;font-size:11px;color:#7b8794;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hl-sty-b{flex:none;width:30px;height:30px;padding:0;display:grid;place-items:center;border:0;border-radius:8px;background:#f5f7f9;box-shadow:inset 0 0 0 1px #d9e0e7;color:#4b5967;cursor:pointer}
+.hl-sty-b[aria-disabled=true]{opacity:.45;cursor:default}
+.hl-sty-pv{display:grid;place-items:center;height:64px;border-radius:10px;background:#f5f7f9;box-shadow:inset 0 0 0 1px #d9e0e7}
+.hl-sty-pill{display:flex;align-items:center;gap:8px;height:36px;padding:0 14px 0 12px;border-radius:999px;font-size:13px;font-weight:700}
+.hl-sty-pill span{width:8px;height:8px;border-radius:50%;background:currentColor}
+.hl-sty-g{display:flex;flex-direction:column;gap:8px}
+.hl-sty-sec{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7b8794}
+.hl-sty-rule{height:1px;background:#e9edf2}
+.hl-sty-two{display:flex;gap:8px}
+.hl-sty-fill{position:relative;flex:1;height:36px;display:grid;place-items:center;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(24,34,45,.18);cursor:pointer}
+.hl-sty-txt{position:relative;flex:1;height:36px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1px #d9e0e7;cursor:pointer}
+.hl-sty-txt b{font-size:15px;line-height:1}
+.hl-sty-txt u{width:16px;height:3px;border-radius:2px}
+.hl-sty-cp{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+.hl-sty-wash{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+.hl-sty-dot{aspect-ratio:1;padding:0;border:0;border-radius:50%;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(24,34,45,.1)}
+.hl-sty-dot[aria-pressed=true]{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--blue)}
+.hl-sty-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.hl-sty-row{display:flex;gap:6px}
+.hl-sty-row>.hl-sty-seg{flex:1}
+.hl-sty-t{position:relative;display:flex;align-items:center;min-width:0;height:30px;border-radius:8px;overflow:hidden;background:#f5f7f9;box-shadow:inset 0 0 0 1px #d9e0e7}
+.hl-sty-i{flex:none;align-self:stretch;width:26px;display:grid;place-items:center;background:#3a4856;color:#fff;font-style:normal;font-size:9.5px;font-weight:700}
+.hl-sty-v{flex:1;min-width:0;width:100%;height:100%;padding:0 4px 0 9px;border:0;background:transparent;font-family:inherit;font-size:13px;font-weight:600;color:inherit;outline:none;cursor:pointer;-moz-appearance:textfield;appearance:none;-webkit-appearance:none}
+.hl-sty-v::-webkit-inner-spin-button,.hl-sty-v::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.hl-sty-u{flex:none;padding-right:10px;font-size:13px;font-weight:500;color:#7b8794}
+.hl-sty-sw{flex:none;width:18px;height:18px;margin-left:8px;border-radius:5px;box-shadow:inset 0 0 0 1px rgba(24,34,45,.25)}
+select.hl-sty-v{background:none;border-radius:0;box-shadow:none;padding-right:28px}
+.hl-sty-seg{display:flex;padding:2px;height:34px;box-sizing:border-box;border-radius:8px;background:#eef1f4}
+.hl-sty-sb{flex:1;display:grid;place-items:center;border:0;border-radius:6px;background:transparent;color:#4b5967;cursor:pointer}
+.hl-sty-sb[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px rgba(24,34,45,.16);color:#2655d4}
+.hl-sty-sq{display:block;width:26px;height:20px;border-radius:4px;background:#fff}
+.hl-sty-chev{position:absolute;right:8px;top:50%;margin-top:-7px;width:14px;height:14px;color:#7b8794;pointer-events:none}
+.hl-sty-hex{flex:1;min-width:0;padding:0 8px;font-size:13px;font-weight:600;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hl-sty-none{font-size:12px;color:#7b8794}
 @media (prefers-reduced-motion:reduce){.hl-app *{transition:none!important}}
 
 html,body{margin:0;height:100%;overflow:hidden;background:transparent}
@@ -343,13 +382,33 @@ input{-webkit-user-select:text!important;user-select:text!important}
 .ov-sel{outline:1.5px solid var(--sel);outline-offset:3px}
 .ov-entered{outline:1px dashed var(--sel);outline-offset:3px}
 .ov-node{outline:1.5px solid var(--sel);border-radius:4px}
+.ov-stop{outline:2px solid #e5484d;background:rgba(229,72,77,.16);border-radius:4px}
 .ovl>.ov-handle{width:12px;height:12px;border:1.5px solid var(--sel);border-radius:3px;background:#fff;pointer-events:auto;cursor:nwse-resize}
 .ovl>.hl-tag{bottom:auto;transform:translateX(-50%);white-space:nowrap}
 .ovl>.ov-dim:not(.ov-tag){transform:none}
 .ov-dim-h{height:7px;border:solid var(--sel);border-width:0 1px;background:linear-gradient(var(--sel),var(--sel)) 0 3px/100% 1px no-repeat}
 .ov-dim-v{width:7px;border:solid var(--sel);border-width:1px 0;background:linear-gradient(var(--sel),var(--sel)) 3px 0/1px 100% no-repeat}
-.ov-gx{top:0;width:1px;height:3000px;background:#d6246e}
-.ov-gy{left:0;height:1px;width:3000px;background:#d6246e}
+.ov-lh{height:calc(var(--t,1px) + 4px);border:solid var(--c);border-width:0 1px;background:linear-gradient(var(--c),var(--c)) 0 50%/100% var(--t,1px) no-repeat}
+.ov-lv{width:calc(var(--t,1px) + 4px);border:solid var(--c);border-width:1px 0;background:linear-gradient(var(--c),var(--c)) 50% 0/var(--t,1px) 100% no-repeat}
+.ovl>.ov-lt{color:var(--c);font:700 9px/11px -apple-system,system-ui,sans-serif;padding:0 3px;white-space:nowrap;transform:translateX(-50%)}
+.ovl>.ov-lt.ov-ltr{transform:translateX(-100%)}
+.ovl>.ov-lt{display:flex;align-items:center;justify-content:center;height:11px;box-sizing:border-box}
+.ovl>.ov-lt:not(.ov-ltv){transform:translateX(-50%)}
+.ovl>.ov-lt.ov-ltv{transform:translate(-50%,-50%) rotate(-90deg)}
+.ovl>.ov-ko{pointer-events:none}
+.ov-lh.ov-lhl{border-right-width:0}.ov-lh.ov-lhr{border-left-width:0}
+.ov-lv.ov-lvt{border-bottom-width:0}.ov-lv.ov-lvb{border-top-width:0}
+.hl-dimrow{display:flex;align-items:center;gap:8px;padding:6px 10px;font-size:12px;font-weight:600}
+.hl-dimn{min-width:16px;text-align:center}
+.hl-dimsws{display:flex;gap:6px;padding:2px 10px 8px;flex-wrap:wrap}
+.hl-dimsw{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;font-weight:600;cursor:pointer}
+.hl-dimsw input{width:28px;height:24px;padding:0;border:1px solid rgba(24,34,45,.2);border-radius:6px;background:none;cursor:pointer}
+.hl-dimsw i{width:28px;height:24px;border-radius:6px;display:block;opacity:.6}
+.ovl>.ov-pick{pointer-events:auto;cursor:pointer}
+.ovl>.ov-pick.ov-lh::after,.ovl>.ov-pick.ov-lv::after{content:"";position:absolute;left:-4px;top:-4px;right:-4px;bottom:-4px}
+.ovl>.ov-pick.ov-lh:hover,.ovl>.ov-pick.ov-lv:hover{filter:brightness(1.25)}
+.ov-gx{top:0;width:1px;height:3000px;background:#e5322d}
+.ov-gy{left:0;height:1px;width:3000px;background:#e5322d}
 .empty{position:absolute;left:0;right:0;top:300px;justify-content:center;color:var(--ink2);font-size:13px;pointer-events:none}
 .live .hl-pop{position:absolute;z-index:2000;animation:popin .16s cubic-bezier(.16,1,.3,1)}
 .live .hl-pop[hidden],.tip[hidden]{display:none}
@@ -405,6 +464,7 @@ input{-webkit-user-select:text!important;user-select:text!important}
 .pc.hl-scroll>.lab-root{height:auto!important;min-height:100%!important}
 .pc.hl-panes{overflow:hidden}
 .hl-panes [data-hl-p=root]{height:100%!important;min-height:0!important;display:flex!important;flex-direction:column!important}
+.hl-panes [data-hl-p=top]{height:100%!important;min-height:0!important;overflow:hidden!important}
 .hl-panes [data-hl-p=main]{flex:1 1 0!important;height:auto!important;min-height:0!important;overflow:hidden!important;grid-template-rows:minmax(0,1fr)!important}
 .hl-panes [data-hl-p=row]{height:auto!important;min-height:0!important;align-self:stretch!important}
 .hl-panes [data-hl-p=pane],.hl-panes [data-hl-p=frame]{height:auto!important;min-height:0!important;max-height:none!important;align-self:stretch!important;position:relative!important;top:auto!important;overflow-x:hidden!important}
@@ -437,7 +497,7 @@ input{-webkit-user-select:text!important;user-select:text!important}
 .live .hl-ctx .hl-seg-b{height:48px;border-radius:8px}
 .live .hl-ctx .hl-btn:not(.hl-ico){flex-direction:column;gap:6px;min-width:52px;padding:0 9px}
 .live .hl-ctx .hl-ico{width:32px}
-.live .hl-ctx .hl-btn.hl-ico:not(.hl-chip-b){height:36px}
+.live .hl-ctx .hl-btn.hl-ico:not(.hl-chip-b),.live .hl-ctx .hl-btn.hl-style-btn{height:36px}
 .live .hl-ctx .hl-btn .hl-i,.live .hl-ctx .hl-seg-b .hl-i,.live .hl-ctx .hl-swatch{width:19px;height:19px}
 .live .hl-ctx .hl-btn[data-act$="Menu"]:not(.hl-chip-b){display:grid;grid-template-columns:auto auto;justify-content:center;justify-items:center;align-content:center;gap:6px 3px}
 .live .hl-ctx .hl-btn[data-act$="Menu"]:not(.hl-chip-b)>:first-child{grid-column:1/-1}
@@ -642,7 +702,7 @@ html[data-fs=f] .hl-ctx .hl-group[aria-label=Component],html[data-fs=f] .hl-ctx 
 .live .hl-ctx .hl-chip .hl-chip-t{width:auto;flex:1 1 0;min-width:0}
 .live .hl-ctx .hl-chip .hl-chip-tools{margin-left:auto;flex:none}
 .live .hl-ctx .hl-chip .hl-chip-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-html[data-fs=f] .hl-ctx .hl-group[aria-label=Units],html[data-fs=f] .hl-ctx .hl-group[aria-label=Units]+.hl-sep{display:none}
+html[data-fs=f] .hl-ctx .hl-group[aria-label=Units],html[data-fs=f] .hl-ctx .hl-group[aria-label=Units]+.hl-sep,html[data-fs=f] .hl-ctx .hl-group[aria-label=Arrange]+.hl-sep{display:none}
 html[data-fs=f] .hl-ctx .hl-gp .hl-field{width:64px!important;flex:none}
 html:not([data-fs=a]):not([data-fs=b]):not([data-fs=c]) .hl-ctx .hl-group[aria-label=Layout] .hl-seg{height:36px;box-sizing:border-box}
 html:not([data-fs=a]):not([data-fs=b]):not([data-fs=c]) .hl-ctx .hl-group[aria-label=Layout] .hl-seg-b{height:32px}
@@ -1134,7 +1194,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     ORIG = {};
     S = { next: 2, active: 1, preset: 'free', unit: 'px', lib: [], add: { design: '', count: 1, page: 1 },
       pages: [{ id: 1, name: 'Page 1', bg: null, minW: 1200, pieces: [] }] };
-    view = { dims: false, fit: false, snap: false, keep: true, push: false, lib: false };
+    view = { dims: false, fit: false, snap: false, smart: true, keep: true, push: false, lib: false };
     sel = { ids: [], path: null }; clip = null; undo = []; redo = [];
   }
   function page() { return S.pages.filter(function (p) { return p.id === S.active; })[0] || S.pages[0]; }
@@ -1165,7 +1225,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     return n || null;
   }
   function pathTo(id, t) {
-    var root = elOf(id).firstElementChild, path = [], n = t;
+    var root = elOf(id).firstElementChild, path = [], n = (t && t.closest && t.closest('[data-hl-unit]')) || t;
     while (n && n !== root) { path.unshift([].indexOf.call(n.parentElement.children, n)); n = n.parentElement; }
     return n ? path : null;
   }
@@ -1200,8 +1260,62 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     renderCtx(); overlays();
     if (!n) elOf(to.id).scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }
+  // ---------- fill row: the items of a row share its free room equally, and what is in them is centred ----------
+  function fillMark(k) {
+    var cs = getComputedStyle(k);
+    if (cs.display !== 'flex' && cs.display !== 'grid') k.style.display = 'flex';
+    k.style.justifyContent = 'center'; k.style.alignItems = 'center'; k.style.textAlign = 'center';
+  }
+  function shareRow(row) {
+    var kids = [].filter.call(row.children, function (k) { return k.hasAttribute('data-fill'); }), base = 0;
+    kids.forEach(function (k) { var c = getComputedStyle(k); base = Math.max(base, parseFloat(c.paddingLeft) + parseFloat(c.paddingRight) + parseFloat(c.borderLeftWidth) + parseFloat(c.borderRightWidth)); });
+    kids.forEach(function (k) { k.style.minWidth = '0'; k.style.flex = '1 1 ' + base + 'px'; fillMark(k); });
+  }
+  // automatic (Claude functions): a row with an empty item that gives way shares its room among the items with content;
+  // when nothing is empty any automatic fill goes. Manual fills (Fill row) are never changed here.
+  function autoShare(root) {
+    var rows = [root].concat([].slice.call(root.querySelectorAll('*'))).filter(function (el) {
+      if (!(el instanceof HTMLElement) || el.children.length < 2) return false;
+      var cs = getComputedStyle(el);
+      return /flex/.test(cs.display) && /^row/.test(cs.flexDirection);
+    });
+    rows.forEach(function (row) {
+      var kids = [].filter.call(row.children, cfInFlow);
+      var gap = kids.some(function (k) { return !cfShows(k); });
+      kids.forEach(function (k) {
+        var mark = k.getAttribute('data-fill');
+        // an empty item stops growing while it is empty; its own grow value comes back when it has content again
+        if (k.hasAttribute('data-gap') && cfShows(k)) {
+          var o = JSON.parse(k.getAttribute('data-gap')); k.style.flexGrow = o[0]; k.style.marginLeft = o[1]; k.style.marginRight = o[2]; k.removeAttribute('data-gap');
+        }
+        if (gap && mark === null && !cfShows(k) && !k.hasAttribute('data-gap')) {
+          // the empty item keeps no room and no gap: its margins cancel the row's gap on each side
+          var g = parseFloat(getComputedStyle(row).columnGap) || 0;
+          k.setAttribute('data-gap', JSON.stringify([k.style.flexGrow, k.style.marginLeft, k.style.marginRight]));
+          var at = kids.indexOf(k);
+          k.style.flexGrow = '0'; k.style.marginLeft = (at > 0 ? -g : 0) + 'px'; k.style.marginRight = (at < kids.length - 1 ? -g : 0) + 'px';
+        }
+        if (mark !== null && mark !== 'auto') return;
+        if (gap && cfShows(k)) k.setAttribute('data-fill', 'auto');
+        else if (!gap && mark === 'auto') { k.removeAttribute('data-fill'); k.style.flex = ''; k.style.minWidth = ''; }
+      });
+      shareRow(row);
+    });
+  }
+  // press-Fill mode: take off every automatic fill, restoring what the empty item had before; returns true if anything changed
+  function clearAuto(root) {
+    var changed = false;
+    [].slice.call(root.querySelectorAll('[data-fill="auto"]')).forEach(function (k) {
+      k.removeAttribute('data-fill'); k.style.flex = ''; k.style.minWidth = ''; changed = true;
+    });
+    [].slice.call(root.querySelectorAll('[data-gap]')).forEach(function (k) {
+      var o = JSON.parse(k.getAttribute('data-gap')); k.style.flexGrow = o[0]; k.style.marginLeft = o[1]; k.style.marginRight = o[2]; k.removeAttribute('data-gap'); changed = true;
+    });
+    return changed;
+  }
   function syncNode(p) {
     var el = elOf(p.id);
+    if (view.claude && view.fillAuto && el.firstElementChild) autoShare(el.firstElementChild);
     p.html = el.firstElementChild.outerHTML; el._html = p.html;
     if (p.comp === 'linked') p.comp = 'detached';
   }
@@ -1308,6 +1422,12 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       return '<i style="left:' + p.x * k + 'px;top:' + p.y * k + 'px;width:' + Math.max(3, p.w * k) + 'px;height:' + Math.max(3, p.h * k) + 'px"></i>';
     }).join('') + '</span>';
   }
+  // the design the options bar acts on: the one selected design, or nothing
+  // the designs the scale button acts on: the selected designs, or every visible design on the page when nothing is selected
+  function scaleTargets() {
+    var list = sel.ids.length ? selected() : page().pieces.filter(function (p) { return !p.hidden; });
+    return list.filter(function (p) { return p.kind === 'design'; });
+  }
   function renderTop() {
     var pl = PRESETS.filter(function (r) { return r[0] === S.preset; })[0][1];
     var was = pageStrip(), scrolled = was ? was.scrollLeft : 0;
@@ -1317,8 +1437,8 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       '<div class="hl-line">' + ib('undo', 'Undo', 'undo', 'hl-dimmed', !undo.length, null, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i><i class="hl-gap" style="width:2px"><b>2</b></i>') + ib('redo', 'Redo', 'redo', 'hl-dimmed', !redo.length, null, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i><i class="hl-gap hl-gap-b" style="width:12px"><b>12</b></i>') + '</div>' + SEP +
       '<div class="hl-line"><button type="button" class="hl-btn hl-dimmed" data-act="addBoxMenu">' + ic('box') + '<span>Add Box</span><i class="hl-dimh"><b>90</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:2px"><b>2</b></i><i class="hl-gap hl-gap-b" style="left:-12px;width:12px"><b>12</b></i></button>' +
       '<button type="button" class="hl-btn hl-primary hl-dimmed" data-act="addMenu" style="padding-right:12.6px">' + ic('design') + '<span>Add Design</span>' + '<i class="hl-dimh"><b>132</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:8px"><b>8</b></i></button>' +
-      '<button type="button" class="hl-btn hl-lib-btn hl-dimmed' + (view.lib ? ' hl-on' : '') + '" data-act="view" data-key="lib" aria-pressed="' + view.lib + '">' + ic('library') + '<span>Library</span><i class="hl-dimh"><b>84</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:2px"><b>2</b></i></button>' + '<button type="button" class="hl-btn hl-dimmed" data-act="askClaude">' + ic('design') + '<span>Ask Claude</span><i class="hl-dimh"><b>108</b></i><i class="hl-dimv"><b>32</b></i></button>' + '<button type="button" class="hl-btn hl-dimmed hl-cf-btn' + (view.claude ? ' hl-on' : '') + '" data-act="claudeFns" data-tip="Claude functions: click into parts one level at a time, drag to rearrange, resize and delete with reflow" aria-label="Claude functions" aria-pressed="' + !!view.claude + '">' + ic('move') + '<span>Claude functions</span><i class="hl-gap hl-gap-n" style="left:100%;width:88.75px"><b>89</b></i></button>' + '</div>' + SPACE +
-      '<div class="hl-view">' + '<button type="button" class="hl-btn hl-ico hl-eyetog hl-interact hl-dimmed" data-act="interact" data-tip="Interact (⌘I). Click the designs themselves (hold Option for a moment)" aria-label="Interact" aria-pressed="' + interactOn + '">' + ic('pointer') + '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i></button>' + '<button type="button" class="hl-btn hl-unit-top" data-act="unitMenu" data-tip="Units" aria-label="Units"><span>' + S.unit + '</span>' + ic('chev', 14) + '</button>' + ib('resetMenu', 'Reset to original', 'reset', 'hl-dimmed', false, null, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + eyeTog('dims', 'Dimensions', 'ruler', '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + eyeTog('fit', 'Auto-fit', 'fit', '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap hl-gap-b" style="width:8px"><b>8</b></i>') + '<i class="hl-sep hl-sep-dim"><i class="hl-gap hl-gap-b" style="width:8px"><b>8</b></i><i class="hl-gap hl-gap-n" style="left:9px;width:87.53px"><b>88</b></i></i>' + tog('snap', 'Snap', 'snap', '<i class="hl-dimh"><b>107</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i><i class="hl-span-g" style="width:255px"><b>255</b></i>') + tog('keep', 'Pin', 'keep', '<i class="hl-dimh"><b>59</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + tog('push', 'Push', 'push', '<i class="hl-dimh"><b>69</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap hl-gap-b" style="width:14px"><b>14</b></i>') + '</div>';
+      '<button type="button" class="hl-btn hl-lib-btn hl-dimmed' + (view.lib ? ' hl-on' : '') + '" data-act="view" data-key="lib" aria-pressed="' + view.lib + '">' + ic('library') + '<span>Library</span><i class="hl-dimh"><b>84</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:2px"><b>2</b></i></button>' + '<button type="button" class="hl-btn hl-dimmed" data-act="askClaude">' + ic('design') + '<span>Ask Claude</span><i class="hl-dimh"><b>108</b></i><i class="hl-dimv"><b>32</b></i></button>' + '<button type="button" class="hl-btn hl-dimmed hl-cf-btn' + (view.claude ? ' hl-on' : '') + '" data-act="claudeFns" data-tip="Claude functions: click into parts one level at a time, drag to rearrange, resize and delete with reflow" aria-label="Claude functions" aria-pressed="' + !!view.claude + '">' + ic('move') + '<span>Claude functions</span><i class="hl-gap hl-gap-n" style="left:100%;width:88.75px"><b>89</b></i></button>' + ib('scaleDesign', 'Scale the designs with their boxes', 'scaleDesign', 'hl-dimmed', !scaleTargets().length, scaleTargets().length ? scaleTargets().every(function (p) { return p.scale; }) : null, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i>') + ib('smartGuides', 'Smart guides: red lines show when things line up, and they snap into place', 'smartGuides', 'hl-dimmed', false, !!view.smart, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i>') + '</div>' + SPACE +
+      '<div class="hl-view">' + '<button type="button" class="hl-btn hl-ico hl-eyetog hl-interact hl-dimmed" data-act="interact" data-tip="Interact (⌘I). Click the designs themselves (hold Option for a moment)" aria-label="Interact" aria-pressed="' + interactOn + '">' + ic('pointer') + '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i></button>' + '<button type="button" class="hl-btn hl-unit-top" data-act="unitMenu" data-tip="Units" aria-label="Units"><span>' + S.unit + '</span>' + ic('chev', 14) + '</button>' + ib('resetMenu', 'Reset to original', 'reset', 'hl-dimmed', false, null, '<i class="hl-dimh"><b>30</b></i><i class="hl-dimv"><b>30</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + eyeTog('dims', 'Dimensions (⌘-click for options)', 'ruler', '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + eyeTog('fit', 'Auto-fit', 'fit', '<i class="hl-dimh"><b>32</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap hl-gap-b" style="width:8px"><b>8</b></i>') + '<i class="hl-sep hl-sep-dim"><i class="hl-gap hl-gap-b" style="width:8px"><b>8</b></i><i class="hl-gap hl-gap-n" style="left:9px;width:87.53px"><b>88</b></i></i>' + tog('snap', 'Snap', 'snap', '<i class="hl-dimh"><b>107</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i><i class="hl-span-g" style="width:255px"><b>255</b></i>') + tog('keep', 'Pin', 'keep', '<i class="hl-dimh"><b>59</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap" style="width:3px"><b>3</b></i>') + tog('push', 'Push', 'push', '<i class="hl-dimh"><b>69</b></i><i class="hl-dimv"><b>32</b></i><i class="hl-gap hl-gap-b" style="width:14px"><b>14</b></i>') + '</div>';
     pageStrip().scrollLeft = scrolled;
     // bring the current page into view when you switch, add or delete pages, but otherwise leave the list where you scrolled it
     var now = S.active + ':' + S.pages.length;
@@ -1353,6 +1473,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   // ---------- context bar ----------
   // The right-hand tools: the same six icon buttons in every state; inapplicable ones are greyed.
   function codeGroup() { return group('Code', ib('codeMenu', 'Show code', 'code')); }
+  function styleGroup() { return group('Style', btn('styleOpen', 'Style', null, 'hl-line-btn hl-style-btn')); }
   function toolsGroup(o) {
     return group('Selection', ib('cut', 'Cut  ⌘X', 'cut', '', o.cutOff) + ib('copy', 'Copy  ⌘C', 'copy') +
       ib('paste', 'Paste  ⌘V', 'paste', '', o.pasteOff) + ib('dupUnder', 'Duplicate under  ⌘D', 'under', '', o.dupOff) + ib('dupSide', 'Duplicate to the side', 'side', '', o.dupOff) +
@@ -1394,23 +1515,25 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       var leaf = !n.childElementCount && !(n instanceof SVGElement) && n.textContent.trim();
       var r = rectOf(n);
       var sw = switchOf(n), held = switchesIn(n);
+      var nDes = rectOf(elOf(p.id).firstElementChild);   // a part's X and Y are measured from the top-left of its design
       var nPar = n.parentElement ? rectOf(n.parentElement) : null, nRl = n.hasAttribute('data-ratio'), nLk = n.hasAttribute('data-locked'), nHd = n.style.visibility === 'hidden';
+      var nPs = n.parentElement ? getComputedStyle(n.parentElement) : null, nRow = !!nPs && nPs.display.indexOf('flex') > -1 && nPs.flexDirection.indexOf('row') === 0, nFill = n.hasAttribute('data-fill');
       var nTools = ib('freeMove', isFree(n) ? 'Free move: on  M' : 'Free move: off  M', 'move', 'hl-chip-b' + (isFree(n) ? ' hl-free-on' : ''), nLk && !isFree(n), isFree(n)) + ib('lockNode', nLk ? 'Unlock' : 'Lock', nLk ? 'lock' : 'unlock', 'hl-chip-b', false, nLk) + ib('hideNode', nHd ? 'Show' : 'Hide', nHd ? 'eyeoff' : 'eye', 'hl-chip-b', false, nHd);
       var hid = ' style="opacity:0;pointer-events:none" aria-hidden="true"';
       h = chip(ic(sw ? 'switch' : leaf ? 'text' : 'none', 18), sw ? 'Switch' : leaf ? 'Text' : (n.tagName.toLowerCase() === 'div' ? 'Element' : 'Shape'), 'Inside ' + p.name, false, false, true, nTools) +
         partsGroup() + SEP +
         group('Size', pair(field('nw', 'W', toUnit(r.w, 'w', nPar), 80, nLk) + field('nh', 'H', toUnit(r.h, 'h', nPar), 75, nLk)) +
-          '<button type="button" class="hl-btn hl-line-btn hl-ratio-btn' + (nRl ? ' hl-on' : '') + '" data-act="lockNodeRatio" data-tip="' + (nRl ? 'Ratio locked. Click to unlock' : 'Click to lock this ratio') + '" aria-label="' + (nRl ? 'Unlock ratio' : 'Lock ratio') + '" aria-pressed="' + nRl + '">' + ic('link') + '<span>' + ratioName({ w: r.w, h: r.h }) + '</span></button>') +
-        SEP.replace('class="hl-sep"', 'class="hl-sep"' + hid) + group('Position', pair(field('x', 'X', '', 75, true) + field('y', 'Y', '', 75, true))).replace('class="hl-group"', 'class="hl-group"' + hid) +
+          '<button type="button" class="hl-btn hl-line-btn hl-ratio-btn' + (nRl ? ' hl-on' : '') + '" data-act="lockNodeRatio" data-tip="' + (nRl ? 'Ratio locked. Click to unlock' : 'Click to lock this ratio') + '" aria-label="' + (nRl ? 'Unlock ratio' : 'Lock ratio') + '" aria-pressed="' + nRl + '">' + ic('link') + '<span>' + ratioName({ w: r.w, h: r.h }) + '</span></button>') + (nRow ? '<button type="button" class="hl-btn hl-line-btn' + (nFill ? ' hl-on' : '') + '" data-act="fillRow" data-tip="' + (nFill ? 'Filled: shares the row equally. Click to stop' : 'Share the row with the other items equally') + '" aria-pressed="' + nFill + '"><span>Fill row</span></button>' : '') +
+        SEP + group('Position', pair(field('nx', 'X', toUnit(r.x - nDes.x, 'x', nDes), 75, nLk) + field('ny', 'Y', toUnit(r.y - nDes.y, 'y', nDes), 75, nLk)) + pair(field('nr', 'R', toUnit(r.x - nDes.x + r.w, 'x', nDes), 75, nLk) + field('nb', 'B', toUnit(r.y - nDes.y + r.h, 'y', nDes), 75, nLk))) +
         SEP + group('Units', select('unitMenu', S.unit, 48)) + SEP +
         (held.length ? '' : group('Content', leaf ? field('text', '', n.textContent.trim(), 280, nLk) : '<span style="width:280px"></span>')) +
-        SPACE + codeGroup() + SEP + toolsGroup({ cutOff: nLk, pasteOff: !clip, resetOff: true, delOff: nLk });
+        SPACE + styleGroup() + codeGroup() + SEP + toolsGroup({ cutOff: nLk, pasteOff: !clip, resetOff: true, delOff: nLk });
     } else if (p) {
       var isBox = p.kind === 'box';
       var ratio = ratioName(p);
       var linked = p.comp === 'linked';
       h = (ghost ? chip(ic('fit', 18), pg.name, 'Nothing selected', true) : chip(shapeGlyph(p), p.name, isBox ? '' : (linked ? 'Linked component' : (p.comp ? 'Detached copy' : 'Design')), false, true));
-      var place = group('Position', pair(field('x', 'X', toUnit(p.x, 'x'), 75) + field('y', 'Y', toUnit(p.y, 'y'), 75)));
+      var place = group('Position', pair(field('x', 'X', toUnit(p.x, 'x'), 75) + field('y', 'Y', toUnit(p.y, 'y'), 75)) + pair(field('r', 'R', toUnit(p.x + p.w, 'x'), 75) + field('b', 'B', toUnit(p.y + p.h, 'y'), 75)));
       var size = group('Size', pair(field('w', 'W', toUnit(p.w, 'w'), 80) + field('h', 'H', toUnit(p.h, 'h'), 75)) +
           '<button type="button" class="hl-btn hl-line-btn hl-ratio-btn' + (p.lock ? ' hl-on' : '') + '" data-act="lock" data-tip="' + (p.lock ? 'Ratio locked. Click to unlock' : 'Click to lock this ratio') +
           '" aria-label="' + (p.lock ? 'Unlock ratio ' : 'Lock ratio ') + ratio + '" aria-pressed="' + !!p.lock + '">' + ic('link') + '<span>' + ratio + '</span></button>');
@@ -1424,7 +1547,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
         h += group('Component', btn('saveComp', 'Save as component', 'save', 'hl-line-btn') + btn('updateComp', 'Update master', 'update', '', !linked) + btn('detach', 'Detach', 'detach', '', !linked));
       }
       h += SPACE + group('Arrange', '<button type="button" class="hl-btn hl-line-btn" data-act="orderMenu">' + ic('order') + '<span>Order</span>' + ic('chev', 14) + '</button>') + SEP +
-        (p.group ? groupGroup(false, true) + SEP : '') + codeGroup() + SEP + toolsGroup({ cutOff: p.locked, pasteOff: !clip, delOff: p.locked });
+        (p.group ? groupGroup(false, true) + SEP : '') + styleGroup() + codeGroup() + SEP + toolsGroup({ cutOff: p.locked, pasteOff: !clip, delOff: p.locked });
     }
     if (sel.ids.length || ghost) h += ib('moreMenu', 'More', 'more', 'hl-more');
     var wasNone = ctx.classList.contains('hl-none'), isNone = !sel.ids.length && !ghost;
@@ -1444,6 +1567,48 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   }
 
   // ---------- canvas ----------
+  // A style attribute can carry a font name in double quotes ("Avenir Next"). Inside a double-quoted attribute that quote
+  // ends the attribute early, so the parser drops every declaration after it, colours included. Inside a style value the
+  // quotes are only name delimiters, so they are written as single quotes, which CSS reads the same way. A quote counts as
+  // the end of the attribute only when an attribute, or the tag's end, follows it.
+  // (This reads the markup tag by tag, so only quotes inside a tag are touched, never the text between tags.
+  // Attribute names are matched in any case.)
+  function fixStyleQuotes(html) {
+      if (!/style/i.test(html)) return html;
+      var END = /[ \t\r\n]*(?:\/?>|[A-Za-z_:][-\w:.]*[ \t\r\n]*(?:=|\/?>)|[A-Za-z_:][-\w:.]*[ \t\r\n]+[A-Za-z_:][-\w:.]*[ \t\r\n]*=)/y;
+      var SKIP = /[\s\/]*/y, NAME = /[^\s=\/>]+/y, EQ = /\s*=\s*/y, BARE = /[^\s>]*/y;
+      var out = '', i = 0, n = html.length;
+      while (i < n) {
+        var lt = html.indexOf('<', i);
+        if (lt < 0) { out += html.slice(i); break; }
+        out += html.slice(i, lt); i = lt;
+        if (html.substr(i, 4) === '<!--') { var ce = html.indexOf('-->', i + 4); ce = ce < 0 ? n : ce + 3; out += html.slice(i, ce); i = ce; continue; }
+        var tm = /^<[A-Za-z][^\s\/>]*/.exec(html.substr(i, 80));
+        if (!tm) { out += '<'; i++; continue; }
+        out += tm[0]; i += tm[0].length;
+        while (i < n) {
+          SKIP.lastIndex = i; var ws = SKIP.exec(html)[0]; out += ws; i += ws.length;
+          if (i >= n) break;
+          if (html[i] === '>') { out += '>'; i++; break; }
+          NAME.lastIndex = i; var nm = NAME.exec(html);
+          if (!nm) { out += html[i]; i++; continue; }
+          out += nm[0]; i += nm[0].length;
+          EQ.lastIndex = i; var eq = EQ.exec(html);
+          if (!eq) continue;
+          out += eq[0]; i += eq[0].length;
+          var q = html[i], e;
+          if (q === '"' && /^style$/i.test(nm[0])) {
+            for (e = i + 1; e < n; e++) { if (html[e] === '"') { END.lastIndex = e + 1; if (END.test(html)) break; } }
+            if (e >= n) { out += html.slice(i); i = n; break; }
+            out += '"' + html.slice(i + 1, e).replace(/"/g, "'") + '"'; i = e + 1;
+          } else if (q === '"' || q === "'") {
+            e = html.indexOf(q, i + 1); if (e < 0) e = n - 1;
+            out += html.slice(i, e + 1); i = e + 1;
+          } else { BARE.lastIndex = i; var u = BARE.exec(html)[0]; out += u; i += u.length; }
+        }
+      }
+      return out;
+  }
   function paint() {
     var pg = page();
     [].slice.call(world.querySelectorAll('.pc')).forEach(function (el) { if (!piece(+el.dataset.id)) el.remove(); });
@@ -1453,8 +1618,8 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       if (!el) { el = document.createElement('div'); el.className = 'pc ' + p.kind; el.dataset.id = p.id; world.appendChild(el); }
       if (p.kind === 'design') {
         if (el._html !== p.html) {
-          if (p.live && el.firstElementChild) { var t = document.createElement('template'); t.innerHTML = p.html; el.replaceChild(t.content.firstElementChild, el.firstElementChild); }
-          else el.innerHTML = p.html;
+          if (p.live && el.firstElementChild) { var t = document.createElement('template'); t.innerHTML = fixStyleQuotes(p.html); el.replaceChild(t.content.firstElementChild, el.firstElementChild); }
+          else el.innerHTML = fixStyleQuotes(p.html);
           el._html = p.html; el.firstElementChild.classList.add('lab-root');
         }
       } else {
@@ -1472,6 +1637,27 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       }
       el.classList.toggle('locked', !!p.locked); el.classList.toggle('hl-scroll', !!p.full && !p.panes); el.classList.toggle('hl-panes', !!p.panes);
       el.style.cssText = 'left:' + p.x + 'px;top:' + p.y + 'px;width:' + p.w + 'px;height:' + p.h + 'px;z-index:' + (i + 1) + (p.hidden ? ';display:none' : '');
+      if (p.kind === 'design' && el.firstElementChild) {
+        // the design's own size is written on its root in the HTML; the box stretches that root (see .pc>.lab-root).
+        // Default: the root keeps filling the box, so the design stays its own size. Scale on: the root gets its own size
+        // back and is scaled by one percentage, so the whole design grows or shrinks with the box.
+        var root = el.firstElementChild, tag = p.html.slice(0, p.html.indexOf('>') + 1);
+        var W = /(?:^|[;"\s])width:\s*([\d.]+)px/.exec(tag), H = /(?:^|[;"\s])height:\s*([\d.]+)px/.exec(tag);
+        var nw = W ? +W[1] : 0, nh = H ? +H[1] : 0;
+        // Not every design writes its size as px on its root (it may be 100%, auto, rem, calc...). Then the size it has when Scale is
+        // switched on is its own size: remembered here, and the design is drawn at that size and shrunk or grown from it.
+        if (p.scale && !(nw && nh)) { if (!(p.natW > 0 && p.natH > 0)) { p.natW = p.w; p.natH = p.h; } nw = p.natW; nh = p.natH; }
+        if (p.scale && nw && nh) {
+          if (!root._hlOwn) root._hlOwn = root.getAttribute('style');
+          root.style.setProperty('width', nw + 'px', 'important'); root.style.setProperty('height', nh + 'px', 'important');
+          // measure what the root really came to (padding, borders and box-sizing can make it differ from the written size)
+          var rw = root.offsetWidth || nw, rh = root.offsetHeight || nh;
+          root.style.transformOrigin = '0 0'; root.style.transform = 'scale(' + Math.min(p.w / rw, p.h / rh) + ')';
+        } else if (root._hlOwn) {
+          root.style.removeProperty('width'); root.style.removeProperty('height');
+          root.setAttribute('style', root._hlOwn); root._hlOwn = null;
+        }
+      }
     });
     var sw = stage.clientWidth, sh = stage.clientHeight, right = 0, bottom = 0;
     pg.pieces.forEach(function (p) { right = Math.max(right, p.x + p.w); bottom = Math.max(bottom, p.y + p.h); });
@@ -1488,7 +1674,27 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     stage.style.overflowX = view.fit ? 'hidden' : 'auto';
     document.getElementById('empty').style.display = pg.pieces.length ? 'none' : 'flex';
   }
-  function mark(css, cls, text) {
+  // the colour of the page behind the design: a size label knocks out the design under its own letters and digits in this colour
+  // the page colour: the fallback behind a label that no design element covers
+  function pageKO() {
+    var c = getComputedStyle(stage).backgroundColor;
+    return c && !/^rgba\(0, 0, 0, 0\)$|^transparent$/.test(c) ? c : '#ffffff';
+  }
+  // the colour behind a point, from the boxes the dimension walk recorded: the deepest one that contains it
+  function bgAt(d, x, y) {
+    for (var i = (d.bgs || []).length - 1; i >= 0; i--) {
+      var g = d.bgs[i];
+      if (x >= g[0] && x <= g[0] + g[2] && y >= g[1] && y <= g[1] + g[3]) return g[4];
+    }
+    return d.fb;
+  }
+  function mark(css, cls, text, ko) {
+    if (ko) {
+      // knockout layer: the same text, in the page colour, with a thin stroke so it covers the glyphs' edges. Only the letters and digits are cut, not a box.
+      var k = document.createElement('div');
+      k.className = cls + ' ov-ko'; k.style.cssText = css + ';--ko:' + ko + ';color:var(--ko);-webkit-text-stroke:2px var(--ko);paint-order:stroke fill';
+      k.textContent = text || ''; ovl.appendChild(k);
+    }
     var d = document.createElement('div');
     d.className = cls; d.style.cssText = css;
     if (text) d.textContent = text;
@@ -1496,6 +1702,71 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     return d;
   }
   function box(r) { return 'left:' + r.x + 'px;top:' + r.y + 'px;width:' + r.w + 'px;height:' + r.h + 'px'; }
+  // Dimensions of the parts inside a design, one colour per level: the design's own edge is level 1 (drawn the usual way),
+  // what is directly inside it is level 2, and so on. A part exactly the size of the box around it is just a wrapper: it adds no level.
+  // Levels 1..opt.levels are always shown; below the selected part, opt.below more levels show for that part only.
+  var DIM_COLOURS = ['#a8431f', '#1f9d55', '#2563eb', '#8b3fd9', '#0b8f94', '#d6336c', '#b7791f', '#334155'];
+  function dimOpt() {
+    var o = view.dimOpt = view.dimOpt || {};
+    if (!(o.levels >= 1 && o.levels <= 8)) o.levels = 4;
+    if (!(o.below >= 0 && o.below <= 6)) o.below = 2;
+    if (!o.colours || o.colours.length !== 8) o.colours = DIM_COLOURS.slice();
+    if (!(o.line >= 2 && o.line <= 30)) o.line = 8;
+    if (!Array.isArray(o.pairs)) o.pairs = [];
+    for (var i = 0; i < 7; i++) {
+      var pr = o.pairs[i] || {};
+      o.pairs[i] = { gap: pr.gap >= 0 && pr.gap <= 60 ? pr.gap : 15, split: pr.split >= 0 && pr.split <= 100 ? pr.split : 50 };
+    }
+    return o;
+  }
+  // a line never sits closer than this to its box
+  var DIM_MIN = 2;
+  // the row one level away from this one that shares its top (or right) edge, if there is one
+  function dimPartner(all, d, side) {
+    var r = d.r;
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i], q = e.r;
+      if (e === d || Math.abs(e.lv - d.lv) !== 1) continue;
+      if (side === 'top' && Math.abs(q.y - r.y) < .5 && q.x < r.x + r.w && q.x + q.w > r.x) return e;
+      if (side === 'right' && Math.abs(q.x + q.w - (r.x + r.w)) < .5 && q.y < r.y + r.h && q.y + q.h > r.y) return e;
+    }
+    return null;
+  }
+  // how far a row's line sits from its edge. Where two neighbouring levels share an edge, the gap between their two lines
+  // is the pair's gap, and its split decides how much of it the outer (even level) line takes
+  function dimOff(all, d, side) {
+    var o = dimOpt(), p = dimPartner(all, d, side);
+    if (!p) return o.line;
+    var pr = o.pairs[Math.min(d.lv, p.lv) - 1], T = Math.max(pr.gap + 1, 2 * DIM_MIN);
+    var outer = Math.max(DIM_MIN, Math.min(T - DIM_MIN, T * pr.split / 100));
+    return d.lv % 2 === 0 ? outer : T - outer;
+  }
+  function dimLevels(q, selEl) {
+    var o = dimOpt(), el = elOf(q.id), root = el && el.firstElementChild, out = [], left = 2500, selLv = -1, bgs = [];
+    out.bgs = bgs;
+    if (!root) return out;
+    var rb = getComputedStyle(root).backgroundColor;
+    if (rb && !/^rgba\(0, 0, 0, 0\)$|^transparent$/.test(rb)) { var rr = rectOf(root); bgs.push([rr.x, rr.y, rr.w, rr.h, rb]); }
+    function walk(n, pr, lv, inSel, path) {
+      [].forEach.call(n.children, function (c, i) {
+        if (left <= 0 || /^(style|script|defs|br|title|desc|metadata)$/i.test(c.tagName)) return;
+        var b = c.getBoundingClientRect();
+        if (!(b.width > 0 && b.height > 0)) { walk(c, pr, lv, inSel, path.concat(i)); return; }
+        var r = rectOf(c), same = Math.abs(r.x - pr.x) < .5 && Math.abs(r.y - pr.y) < .5 && Math.abs(r.w - pr.w) < .5 && Math.abs(r.h - pr.h) < .5, L = same ? lv : lv + 1;
+        var cb = getComputedStyle(c).backgroundColor;
+        if (cb && !/^rgba\(0, 0, 0, 0\)$|^transparent$/.test(cb)) bgs.push([r.x, r.y, r.w, r.h, cb]);
+        var isSel = c === selEl, here = inSel || isSel;
+        if (isSel) selLv = L;
+        var always = L < o.levels, below = here && selLv >= 0 && L > selLv && L <= selLv + o.below;
+        if (!same && (always || below)) { out.push({ r: r, lv: L, path: path.concat(i) }); left--; }
+        // only go deeper where something deeper could be shown
+        var more = L + 1 < o.levels || (here && selLv >= 0 && L < selLv + o.below) || (selEl && c.contains(selEl) && c !== selEl) || isSel;
+        if (more && c.tagName.toLowerCase() !== 'svg' && switchOf(c) !== c) walk(c, r, L, here, path.concat(i));
+      });
+    }
+    walk(root, rectOf(el), 0, false, []);
+    return out;
+  }
   function overlays() {
     ovl.innerHTML = '';
     var n = node();
@@ -1524,8 +1795,67 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       mark('left:' + (q.x + q.w + 12) + 'px;top:' + q.y + 'px;height:' + q.h + 'px', 'ov-dim-v');
       mark('left:' + (q.x + q.w + 18) + 'px;top:' + (q.y + q.h / 2 - 10) + 'px', 'hl-tag ov-dim', q.h.toFixed(2) + ' px');
     });
-    guides.x.forEach(function (x) { mark('left:' + x + 'px', 'ov-gx'); });
-    guides.y.forEach(function (y) { mark('top:' + y + 'px', 'ov-gy'); });
+    if (view.dims) {
+      var all = [], taken = [], pageFb = pageKO();
+      page().pieces.filter(function (q) { return !q.hidden; }).forEach(function (q) {
+        var dl = dimLevels(q, n && one() === q ? n : null);
+        dl.forEach(function (d) { d.id = q.id; d.bgs = dl.bgs; d.fb = pageFb; all.push(d); });
+      });
+      // outer levels first, biggest first, so they get the best spots; every size tag then takes the first free spot inside its part
+      all.sort(function (x, y) { return x.lv - y.lv || y.r.w * y.r.h - x.r.w * x.r.h; });
+      // levels alternate: the design edge (level 0) is outside, level 1 inside, level 2 outside, and so on
+      function free(x, y, w, h) { return !taken.some(function (t) { return x < t[0] + t[2] + 2 && x + w + 2 > t[0] && y < t[1] + t[3] + 2 && y + h + 2 > t[1]; }); }
+      // a label is measured with the real font: a standard gap of 3px each side of it; if the line is too short for that,
+      // the gap can take the space left, but always keeps 4px at each end; if the label still can't fit, its font gets smaller (6px is the least)
+      var mctx = document.createElement('canvas').getContext('2d');
+      function textW(s, px) { mctx.font = '700 ' + px + 'px -apple-system, system-ui, sans-serif'; return mctx.measureText(s).width; }
+      function across(L, s, x0, y0, horiz) {
+        // try 9px first, then smaller; at each size try the middle of the line, then every other spot along it
+        var edge = 2, pad = 3, th = 11, avail = L - 2 * edge;
+        var sizes = [9, 8, 7, 6];
+        for (var i = 0; i < sizes.length; i++) {
+          var fs = sizes[i], G = textW(s, fs) + 2 * pad;
+          if (G > avail) continue;
+          var lo = edge, hi = L - edge - G, mid = (lo + hi) / 2, step = Math.max(1, (hi - lo) / 30), cands = [], tw = G - 2 * pad;
+          for (var a0 = lo; a0 <= hi + .01; a0 += step) cands.push(a0);
+          cands.sort(function (p, q) { return Math.abs(p - mid) - Math.abs(q - mid); });
+          for (var j = 0; j < cands.length; j++) {
+            // the collision box is the text itself; the padding is only the gap on the line
+            var A = cands[j], X = horiz ? x0 + A + pad : x0 - th / 2, Y = horiz ? y0 - th / 2 : y0 + A + pad, W = horiz ? tw : th, H = horiz ? th : tw;
+            if (!free(X, Y, W, H)) continue;
+            taken.push([X, Y, W, H]);
+            return { m: A + G / 2, a0: A, G: G, fs: fs };
+          }
+        }
+        return null;
+      }
+      all.forEach(function (d) {
+        var r = d.r, out = d.lv % 2 === 0;
+        var c = '--c:' + dimOpt().colours[1 + (d.lv - 1) % 7] + ';--t:1px;', cap = 5;
+        var offH = dimOff(all, d, 'top'), offV = dimOff(all, d, 'right');
+        var Ly = out ? r.y - offH : r.y + offH, Lx = out ? r.x + r.w + offV : r.x + r.w - offV, th = 11;
+        var hy = Ly - cap / 2, vx = Lx - cap / 2;
+        // every line and number of this part is a click target that selects the part
+        var P = function () { var e = ovl.lastChild; e.classList.add('ov-pick'); e.dataset.act = 'dimPick'; e.dataset.id = d.id; e.dataset.v = d.path.join('.'); };
+        var wt = +r.w.toFixed(2) + 'px', ht = +r.h.toFixed(2) + 'px';
+        var sw = across(r.w, wt, r.x, Ly, true), sh = across(r.h, ht, Lx, r.y, false);
+        if (!sw) { mark(c + 'left:' + r.x + 'px;top:' + hy + 'px;width:' + r.w + 'px', 'ov-lh'); P(); }
+        else {
+          mark(c + 'left:' + r.x + 'px;top:' + hy + 'px;width:' + sw.a0 + 'px', 'ov-lh ov-lhl'); P();
+          mark(c + 'left:' + (r.x + sw.a0 + sw.G) + 'px;top:' + hy + 'px;width:' + (r.w - sw.a0 - sw.G) + 'px', 'ov-lh ov-lhr'); P();
+          mark(c + 'left:' + (r.x + sw.m) + 'px;top:' + (Ly - th / 2) + 'px;padding:0;font-size:' + sw.fs + 'px', 'ov-lt', wt, bgAt(d, r.x + sw.m, Ly)); P();
+        }
+        if (!sh) { mark(c + 'left:' + vx + 'px;top:' + r.y + 'px;height:' + r.h + 'px', 'ov-lv'); P(); }
+        else {
+          mark(c + 'left:' + vx + 'px;top:' + r.y + 'px;height:' + sh.a0 + 'px', 'ov-lv ov-lvt'); P();
+          mark(c + 'left:' + vx + 'px;top:' + (r.y + sh.a0 + sh.G) + 'px;height:' + (r.h - sh.a0 - sh.G) + 'px', 'ov-lv ov-lvb'); P();
+          mark(c + 'left:' + Lx + 'px;top:' + (r.y + sh.m) + 'px;padding:0;font-size:' + sh.fs + 'px', 'ov-lt ov-ltv', ht, bgAt(d, Lx, r.y + sh.m)); P();
+        }
+      });
+    }
+    var stopEl = cfBlockEl(); if (stopEl) mark(box(rectOf(stopEl)), 'ov-stop');
+    guides.x.forEach(function (g) { mark('left:' + g.p + 'px;top:' + g.a + 'px;height:' + (g.b - g.a) + 'px', 'ov-gx'); });
+    guides.y.forEach(function (g) { mark('top:' + g.p + 'px;left:' + g.a + 'px;width:' + (g.b - g.a) + 'px', 'ov-gy'); });
   }
   function render() {
     GAP = S.gap == null ? 24 : S.gap;
@@ -1871,6 +2201,36 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   document.addEventListener('mouseout', function (e) {
     if (openKey === 'parts' && !(e.relatedTarget && pop.contains(e.relatedTarget))) peek(null);
   });
+  // ⌘-click on Dimensions: how many levels always show, how many show below the selection, and each level's colour
+  function claudeBody() {
+    return '<span class="hl-pop-t">Claude functions</span>' + items('claudeFill', [['manual', 'Fill row: press Fill'], ['auto', 'Fill row: automatic']], view.fillAuto ? 'auto' : 'manual') +
+      '<i class="hl-rule"></i><span class="hl-pop-t">Dropping a design on a row</span>' +
+      items('claudeDrop', [['where', 'By where I release'], ['row', 'Always into the row'], ['top', 'Always on top']], view.dropMode || 'where') +
+      '<span style="font-size:12px;opacity:.7;padding:2px 4px">Hold Shift while dropping or pasting to put it into the row.</span>';
+  }
+  function dimBody() {
+    var o = dimOpt();
+    function stepB(key, v, lo, hi, u, st) {
+      return '<button type="button" class="hl-btn hl-ico" data-act="dimOpt" data-v="' + key + ':-' + st + '"' + (v <= lo ? ' aria-disabled="true"' : '') + '>−</button><b class="hl-dimn" style="margin:0 4px">' + v + u + '</b>' +
+        '<button type="button" class="hl-btn hl-ico" data-act="dimOpt" data-v="' + key + ':' + st + '"' + (v >= hi ? ' aria-disabled="true"' : '') + '>+</button>';
+    }
+    function step(key, label, v, lo, hi, u, st) {
+      return '<div class="hl-dimrow"><span class="hl-grow">' + label + '</span>' + stepB(key, v, lo, hi, u || '', st || 1) + '</div>';
+    }
+    function swatch(c) { return '<i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:3px;background:' + c + '"></i>'; }
+    var pairRows = o.pairs.map(function (p, i) {
+      return '<div class="hl-dimrow"><span class="hl-grow">' + swatch(o.colours[1 + i % 7]) + swatch(o.colours[1 + (i + 1) % 7]) + (i + 2) + '–' + (i + 3) + '</span>' +
+        stepB('pg' + (i + 1), p.gap, 0, 60, 'px', 1) + '<span style="width:8px"></span>' + stepB('ps' + (i + 1), p.split, 0, 100, '%', 10) + '</div>';
+    }).join('');
+    var sw = o.colours.map(function (c, i) {
+      return i === 0 ? '<span class="hl-dimsw" title="The design edge keeps its usual colour"><i style="background:' + c + '"></i>1</span>' : '<label class="hl-dimsw" title="Level ' + (i + 1) + '"><input type="color" value="' + c + '" data-dimcol="' + i + '">' + (i + 1) + '</label>';
+    }).join('');
+    return '<div class="hl-pop-head"><span class="hl-pop-t">Dimensions</span></div>' + step('levels', 'Levels always shown', o.levels, 1, 8) + step('below', 'Extra levels under the selection', o.below, 0, 6) +
+      step('line', 'Distance of lines from their box', o.line, 2, 30, 'px') +
+      '<div class="hl-dimrow"><span class="hl-grow">Gap between levels · outer line %</span></div>' + pairRows +
+      '<div class="hl-dimrow"><span class="hl-grow">Colours (level 1 is the design edge)</span></div><div class="hl-dimsws">' + sw + '</div>' +
+      '<button type="button" class="hl-mi" data-act="dimOpt" data-v="reset"><span class="hl-grow">Back to defaults</span></button>';
+  }
   function items(act, list, current) {
     return list.map(function (i) {
       return '<button type="button" class="hl-mi' + (i[0] === current ? ' hl-mi-on' : '') + '" data-act="' + act + '" data-v="' + i[0] + '">' +
@@ -3911,17 +4271,25 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   function fitInto(src) {
     var n = node(), p = one();
     if (!(n instanceof HTMLElement) || !p) return false;
+    if (src.scale) { // a scaled design is drawn at its own size and shrunk to its box, so measure that size
+      var t0 = document.createElement('div'); t0.innerHTML = fixStyleQuotes(src.html);
+      var s0 = t0.firstElementChild && t0.firstElementChild.style, nw = s0 && parseFloat(s0.width), nh = s0 && parseFloat(s0.height);
+      if (!/px$/.test(s0 && s0.width)) nw = 0; if (!/px$/.test(s0 && s0.height)) nh = 0;   // 100% or auto is not a size in px
+      if (!(nw > 0 && nh > 0)) { nw = src.natW; nh = src.natH; }
+      if (nw > 0 && nh > 0) src = { html: src.html, w: nw, h: nh };
+    }
     var bw = n.clientWidth, bh = n.clientHeight;
     if (!bw || !bh || !(src.w > 0) || !(src.h > 0) || typeof src.html !== 'string') return false;
     var ratio = (bw / bh) / (src.w / src.h), cover = ratio > .85 && ratio < 1.15;
     var k = cover ? Math.max(bw / src.w, bh / src.h) : Math.min(bw / src.w, bh / src.h);
-    var tmp = document.createElement('div'); tmp.innerHTML = src.html;
-    var bg = tmp.firstElementChild && tmp.firstElementChild.style.backgroundColor || 'transparent';
+    // the paste is one part: it is selected and dragged whole, never by the layers inside it
+    var iw = src.w * k, ih = src.h * k, uw = cover ? bw : iw, uh = cover ? bh : ih;
     change(function () {
       if (getComputedStyle(n).position === 'static') n.style.position = 'relative';
       n.style.overflow = 'hidden';
-      n.insertAdjacentHTML('beforeend', '<div data-hl-fit style="position:absolute;left:0;top:0;right:0;bottom:0;overflow:hidden;background:' + bg + '">' +
-        '<div style="position:absolute;left:' + ((bw - src.w * k) / 2) + 'px;top:' + ((bh - src.h * k) / 2) + 'px;width:' + src.w + 'px;height:' + src.h + 'px;transform:scale(' + k + ');transform-origin:0 0">' + src.html + '</div></div>');
+      n.insertAdjacentHTML('beforeend', '<div data-hl-unit data-lab-free style="-webkit-text-fill-color:currentcolor;position:absolute;z-index:1;overflow:hidden;left:' + ((bw - uw) / 2) + 'px;top:' + ((bh - uh) / 2) + 'px;width:' + uw + 'px;height:' + uh + 'px">' +
+        '<div style="position:absolute;left:' + ((uw - iw) / 2) + 'px;top:' + ((uh - ih) / 2) + 'px;width:' + src.w + 'px;height:' + src.h + 'px;transform:scale(' + k + ');transform-origin:0 0">' + src.html + '</div></div>');
+      sel = { ids: [p.id], path: pathTo(p.id, n.lastElementChild) };
       syncNode(p);
     });
     toast(cover ? 'Pasted to fill the part (edges trimmed a little).' : 'Pasted to fit the part (all of it shown).');
@@ -3929,6 +4297,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   }
   function paste() {
     if (!clip) return;
+    if (view.claude && pasteIntoRow()) return;
     if (fitPaste && node()) {
       var src = clip.type === 'node' ? { html: clip.backed || clip.solo, w: clip.w, h: clip.h } : clip.type === 'pieces' && clip.items.length === 1 ? clip.items[0] : null;
       if (src && fitInto(src)) return;
@@ -4350,6 +4719,8 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
 
   // ---------- free move: off for every part until switched on for that part (button on its chip, or M) ----------
   ICONS.move = '<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/>';
+  ICONS.smartGuides = '<path d="M4 3v18"/><rect x="7" y="5" width="13" height="5" rx="1"/><rect x="7" y="14" width="8" height="5" rx="1"/>';
+  ICONS.scaleDesign = '<path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/>';
   // ---------- align, group, resize handles, zoom and pan, copy style, paste from outside the lab ----------
   ICONS.alignL = '<path d="M4 3v18"/><rect x="7" y="5" width="13" height="5" rx="1.5"/><rect x="7" y="14" width="8" height="5" rx="1.5"/>';
   ICONS.alignCX = '<path d="M12 3v18"/><rect x="5" y="5" width="14" height="5" rx="1.5"/><rect x="8" y="14" width="8" height="5" rx="1.5"/>';
@@ -4436,7 +4807,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     e.preventDefault();
     var dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
     var cur = view.fit ? scale : (view.zoom || 100) / 100;
-    var next = Math.max(.25, Math.min(4, cur * Math.exp(-dy * .002)));
+    var next = Math.max(.25, Math.min(4, cur * Math.exp(-dy * .005)));
     var b = world.getBoundingClientRect(), wx = (e.clientX - b.left) / scale, wy = (e.clientY - b.top) / scale;
     // while the pinch is going, keep the page as one finished picture that is only scaled; redraw it sharp once it stops
     world.style.willChange = 'transform'; clearTimeout(zoomIdle); zoomIdle = setTimeout(function () { world.style.willChange = ''; }, 220);
@@ -4494,24 +4865,161 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     toast('Style pasted');
   }
 
+  // ---------- Style dropdown: shows and writes the inline style that copy and paste already use ----------
+  var STY_WASH = [['Mint', '#c1f5c4', '#0b4d1b'], ['Sky', '#c4dbfa', '#123e8a'], ['Rose', '#f5cfe6', '#7a1450'], ['Lilac', '#e8d6fb', '#4b1c8a'],
+    ['Butter', '#f9e39a', '#6b4a00'], ['Coral', '#f7cbc7', '#8a2418'], ['Aqua', '#b0f5e2', '#0b5a4a'], ['Stone', '#e5e7eb', '#333b45']];
+  var STY_SHADOW = { none: 'none', soft: '0 2px 5px rgba(24,34,45,.22)', lift: '0 8px 14px -4px rgba(24,34,45,.38)' };
+  var STY_FONTS = ['DM Sans', 'Fraunces'];
+  var STY_ICON = {
+    copy: '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M15 9V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h3"/>',
+    paste: '<rect x="5" y="5" width="14" height="16" rx="2"/><path d="M9 5V3h6v2M9 11h6M9 15h4"/>',
+    reset: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+    bucket: '<path d="M6 11 13 4l7 7-7 7z"/><path d="M20 16c0 1.5-1 2.5-2 2.5s-2-1-2-2.5 2-3 2-3 2 1.5 2 3z" fill="currentColor"/>',
+    size: '<path d="M3 18 8 6l5 12M5 14h6M15 18l3-9 3 9M16.5 15.5h3"/>',
+    line: '<path d="M3 5h18M3 19h18M12 8v8"/>',
+    track: '<path d="M3 12h18M6 9l-3 3 3 3M18 9l3 3-3 3"/>',
+    radius: '<path d="M4 20V11a7 7 0 0 1 7-7h9"/>',
+    opacity: '<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>',
+    square: '<rect x="4" y="4" width="16" height="16" rx="3"/>',
+    padV: '<path d="M3 4h18M3 20h18"/><rect x="8" y="8" width="8" height="8" rx="1"/>',
+    padH: '<path d="M4 4v16M20 4v16"/><rect x="8" y="9" width="8" height="6" rx="1"/>',
+    left: '<path d="M4 6h16M4 10h10M4 14h16M4 18h10"/>',
+    centre: '<path d="M4 6h16M7 10h10M4 14h16M7 18h10"/>',
+    right: '<path d="M4 6h16M10 10h10M4 14h16M10 18h10"/>',
+    chev: '<path d="M6 9l6 6 6-6"/>'
+  };
+  function sIc(k, w) {
+    return '<svg width="' + (w || 14) + '" height="' + (w || 14) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + STY_ICON[k] + '</svg>';
+  }
+  // computed colours come back as rgb(); a transparent fill reads as white in the picker
+  function rgbHex(c) {
+    if (!c || /^rgba\(.*,\s*0\)$/.test(c)) return '#ffffff';
+    var m = /(\d+),\s*(\d+),\s*(\d+)/.exec(c);
+    return m ? '#' + [1, 2, 3].map(function (i) { return ('0' + (+m[i]).toString(16)).slice(-2); }).join('') : '#000000';
+  }
+  // black or white, whichever reads on this fill
+  function ink(hex) {
+    var r = parseInt(hex.slice(1, 3), 16), g = parseInt(hex.slice(3, 5), 16), b = parseInt(hex.slice(5, 7), 16);
+    return (0.299 * r + 0.587 * g + 0.114 * b) > 150 ? '#18222d' : '#ffffff';
+  }
+  // brightness of a hex colour, 0 to 255
+  function bright(hex) { return 0.299 * parseInt(hex.slice(1, 3), 16) + 0.587 * parseInt(hex.slice(3, 5), 16) + 0.114 * parseInt(hex.slice(5, 7), 16); }
+  // one field's value as CSS: a number from a field, or a colour/font/choice as it is
+  function styleFromInput(k, v, numeric) {
+    var o = {};
+    if (!numeric) { o[k] = v; return o; }
+    if (k === 'padding-v') { o['padding-top'] = o['padding-bottom'] = v + 'px'; }
+    else if (k === 'padding-h') { o['padding-left'] = o['padding-right'] = v + 'px'; }
+    else if (k === 'border-width') { o['border-width'] = v + 'px'; o['border-style'] = v > 0 ? 'solid' : 'none'; }
+    else if (k === 'opacity') o[k] = String(v / 100);
+    else if (k === 'line-height') o[k] = String(v);
+    else o[k] = v + 'px';
+    return o;
+  }
+  function applyStyle(props, redraw) {
+    var p = one(), n = styleRoot();
+    if (!p || !n) return toast('Select a design or part first');
+    if (p.locked || n.hasAttribute('data-locked')) return toast('This one is locked');
+    change(function () {
+      Object.keys(props).forEach(function (k) { n.style.setProperty(k, props[k]); });
+      syncNode(p);
+    });
+    if (redraw && openKey === 'style') pop.innerHTML = styleBody();
+  }
+  function styleBody() {
+    var p = one(), n = styleRoot();
+    if (!p || !n) return '<div class="hl-sty"><span class="hl-pop-t">Style</span><span class="hl-sty-none">Select a design or part first</span></div>';
+    var part = !!node(), cs = getComputedStyle(n);
+    var num = function (k) { return Math.round(parseFloat(cs.getPropertyValue(k)) * 10) / 10 || 0; };
+    var fs = num('font-size'), fill = rgbHex(cs.backgroundColor), text = rgbHex(cs.color), edge = rgbHex(cs.borderTopColor);
+    var lh = cs.lineHeight === 'normal' ? 1.2 : Math.round(parseFloat(cs.lineHeight) / fs * 100) / 100;
+    var fam = cs.fontFamily.split(',')[0].replace(/["']/g, '').trim(), fonts = STY_FONTS.indexOf(fam) < 0 ? [fam].concat(STY_FONTS) : STY_FONTS;
+    var wt = cs.fontWeight, al = cs.textAlign === 'start' ? 'left' : cs.textAlign;
+    var sh = cs.boxShadow === 'none' ? 'none' : cs.boxShadow.indexOf('14px') >= 0 ? 'lift' : cs.boxShadow.indexOf('5px') >= 0 ? 'soft' : '';
+    var grp = function (title, html) { return '<div class="hl-sty-g"><div class="hl-sty-sec">' + title + '</div>' + html + '</div>'; };
+    var tile = function (tip, icon, field, unit) { return '<label class="hl-sty-t" data-tip="' + tip + '"><span class="hl-sty-i">' + sIc(icon, 14) + '</span>' + field + (unit ? '<span class="hl-sty-u">' + unit + '</span>' : '') + '</label>'; };
+    var nf = function (tip, icon, key, val, unit, step) { return tile(tip, icon, '<input class="hl-sty-v" type="number" step="' + (step || 1) + '" data-sp="' + key + '" value="' + val + '" aria-label="' + tip + '">', unit); };
+    var cp = function (tip, key, val) { return '<input class="hl-sty-cp" type="color" data-sp="' + key + '" value="' + val + '" aria-label="' + tip + '">'; };
+    var sb = function (tip, set, on, inner) { return '<button type="button" class="hl-sty-sb" data-act="styleSet" data-set=\'' + set + '\' data-tip="' + tip + '" aria-label="' + tip + '" aria-pressed="' + on + '">' + inner + '</button>'; };
+    var wash = STY_WASH.map(function (w) {
+      return '<button type="button" class="hl-sty-dot" data-act="styleSet" data-set=\'' + JSON.stringify({ 'background-color': w[1], color: w[2] }) + '\' data-tip="' + w[0] + ' wash" aria-label="' + w[0] + ' wash" aria-pressed="' + (w[1] === fill) + '" style="background:' + w[1] + '"></button>';
+    }).join('');
+    var weights = [['400', 'Regular'], ['600', 'Semibold'], ['700', 'Bold']];
+    var aligns = [['left', 'Align left', 'left'], ['center', 'Align centre', 'centre'], ['right', 'Align right', 'right']];
+    var shadows = [['none', 'No shadow'], ['soft', 'Soft shadow'], ['lift', 'Lift shadow']];
+    return '<div class="hl-sty">' +
+      '<div class="hl-sty-h"><div class="hl-sty-hl"><b>Style</b><span>Applies to: ' + esc(p.name || 'Design') + (part ? ' (part)' : '') + '</span></div>' +
+        '<button type="button" class="hl-sty-b" data-act="copyStyle" data-tip="Copy style" aria-label="Copy style">' + sIc('copy', 15) + '</button>' +
+        '<button type="button" class="hl-sty-b" data-act="pasteStyle" data-tip="Paste style" aria-label="Paste style">' + sIc('paste', 15) + '</button>' +
+        '<button type="button" class="hl-sty-b" aria-disabled="true" data-tip="Reset to how it started" aria-label="Reset to how it started">' + sIc('reset', 15) + '</button></div>' +
+      '<div class="hl-sty-pv"><span class="hl-sty-pill" style="background:' + fill + ';color:' + (Math.abs(bright(fill) - bright(text)) < 80 ? ink(fill) : text) + '"><span></span>To apply</span></div>' +
+      grp('Colour',
+        '<div class="hl-sty-two">' +
+          '<label class="hl-sty-fill" data-tip="Fill colour" style="background:' + fill + ';color:' + ink(fill) + '">' + sIc('bucket', 16) + cp('Fill colour', 'background-color', fill) + '</label>' +
+          '<label class="hl-sty-txt" data-tip="Text colour"><b style="color:' + text + '">A</b><u style="background:' + text + '"></u>' + cp('Text colour', 'color', text) + '</label>' +
+        '</div>' +
+        '<div class="hl-sty-wash">' + wash + '</div>') +
+      '<div class="hl-sty-rule"></div>' +
+      grp('Type',
+        '<label class="hl-sty-t" data-tip="Font"><span class="hl-sty-i" style="font-size:9.5px">Aa</span><select class="hl-sty-v" data-sp="font-family" aria-label="Font">' +
+          fonts.map(function (f) { return '<option' + (f === fam ? ' selected' : '') + '>' + f + '</option>'; }).join('') + '</select><span class="hl-sty-chev">' + sIc('chev', 14) + '</span></label>' +
+        '<div class="hl-sty-g3">' + nf('Font size', 'size', 'font-size', fs, 'px') + nf('Line height', 'line', 'line-height', lh, '×', 0.1) + nf('Letter spacing', 'track', 'letter-spacing', num('letter-spacing'), 'px', 0.5) + '</div>' +
+        '<div class="hl-sty-row">' +
+          '<div class="hl-sty-seg">' + weights.map(function (x) { return sb(x[1], '{"font-weight":"' + x[0] + '"}', wt === x[0], '<span style="font-weight:' + x[0] + ';font-size:15px;line-height:1">A</span>'); }).join('') + '</div>' +
+          '<div class="hl-sty-seg">' + aligns.map(function (x) { return sb(x[1], '{"text-align":"' + x[0] + '"}', al === x[0], sIc(x[2], 16)); }).join('') + '</div>' +
+        '</div>') +
+      '<div class="hl-sty-rule"></div>' +
+      grp('Shape',
+        '<div class="hl-sty-g3">' + nf('Corner radius', 'radius', 'border-radius', num('border-top-left-radius'), 'px') + nf('Opacity', 'opacity', 'opacity', Math.round(+cs.opacity * 100), '%') + nf('Border width', 'square', 'border-width', num('border-top-width'), 'px') + '</div>' +
+        '<div class="hl-sty-g3">' +
+          '<label class="hl-sty-t" data-tip="Border colour"><span class="hl-sty-i">' + sIc('square', 14) + '</span><span class="hl-sty-sw" style="background:' + edge + '"></span>' + cp('Border colour', 'border-color', edge) + '</label>' +
+          nf('Padding vertical', 'padV', 'padding-v', num('padding-top'), 'px') + nf('Padding horizontal', 'padH', 'padding-h', num('padding-left'), 'px') +
+        '</div>' +
+        '<div class="hl-sty-seg">' + shadows.map(function (x) { return sb(x[1], '{"box-shadow":"' + STY_SHADOW[x[0]] + '"}', sh === x[0], '<span class="hl-sty-sq" style="box-shadow:' + STY_SHADOW[x[0]] + '"></span>'); }).join('') + '</div>') +
+      '</div>';
+  }
+  // typed or picked values from the Style dropdown
+  document.addEventListener('change', function (e) {
+    var k = e.target.dataset.sp;
+    if (!k) return;
+    var numeric = e.target.type === 'number', v = numeric ? parseFloat(e.target.value) : e.target.value;
+    if (numeric && isNaN(v)) return;
+    applyStyle(styleFromInput(k, v, numeric), e.target.type === 'color');
+  });
+
   // a design can show all of itself, or only one page-height of it with the rest scrolling inside the box
   function designs() { return selected().filter(function (q) { return q.kind === 'design'; }); }
   // Split a page into panes that scroll on their own: the header stays, and under it each column scrolls by itself.
   // Blocks stacked in one column are gathered into its first block; a hidden marker keeps the place they came from.
   function setupPanes(root) {
     var seen = function (n) { var cs = getComputedStyle(n), r = n.getBoundingClientRect(); return cs.display !== 'none' && r.width > 8 && r.height > 8; };
-    var kids = [].filter.call(root.children, seen); if (kids.length < 2) return false;
+    // parts that float over the layout (absolute, fixed) are not columns
+    var flow = function (n) { return seen(n) && !/^(absolute|fixed)$/.test(getComputedStyle(n).position); };
+    var scrolls = function (n) { return /^(auto|scroll|overlay)$/.test(getComputedStyle(n).overflowY); };
+    // a design is often wrapped in boxes that hold one thing each (the lab adds one itself): look through them to the real layout
+    var wrap = [], top = root;
+    for (var g = 0; g < 8; g++) { var only = [].filter.call(top.children, seen); if (only.length === 1 && only[0] instanceof HTMLElement) { wrap.push(top); top = only[0]; } else break; }
+    var kids = [].filter.call(top.children, flow); if (kids.length < 2) return false;
+    // the boxes inside a layout area, grouped into columns by their left edge (a few pixels either way counts as the same edge)
+    function columnsOf(area) {
+      var blocks = [], rows = [];
+      [].filter.call(area.children, flow).forEach(function (c) {
+        var cs = getComputedStyle(c);
+        if (cs.display === 'flex' && cs.flexDirection === 'row' && c.children.length > 1) { rows.push(c); [].filter.call(c.children, flow).forEach(function (g) { blocks.push(g); }); } else blocks.push(c);
+      });
+      var cols = [];
+      blocks.forEach(function (b) { var x = b.getBoundingClientRect().left, c = cols.filter(function (k) { return Math.abs(k.x - x) < 12; })[0]; if (!c) cols.push(c = { x: x, list: [] }); c.list.push(b); });
+      return { rows: rows, cols: cols };
+    }
+    // usually a header above, and the big area below holds the columns; if that has no columns, the columns are the layout itself
     var main = kids.slice().sort(function (a, b) { var x = a.getBoundingClientRect(), y = b.getBoundingClientRect(); return y.width * y.height - x.width * x.height; })[0];
-    var blocks = [], rows = [];
-    [].filter.call(main.children, seen).forEach(function (c) {
-      var cs = getComputedStyle(c);
-      if (cs.display === 'flex' && cs.flexDirection === 'row' && c.children.length > 1) { rows.push(c); [].filter.call(c.children, seen).forEach(function (g) { blocks.push(g); }); } else blocks.push(c);
-    });
-    var cols = [];
-    blocks.forEach(function (b) { var x = b.getBoundingClientRect().left, c = cols.filter(function (k) { return Math.abs(k.x - x) < 6; })[0]; if (!c) cols.push(c = { x: x, list: [] }); c.list.push(b); });
+    var found = columnsOf(main), asTop = false;
+    if (found.cols.length < 2) { found = columnsOf(top); asTop = true; main = top; }
+    var rows = found.rows, cols = found.cols;
     if (cols.length < 2) return false;
     var n = 0;
-    root.setAttribute('data-hl-p', 'root'); main.setAttribute('data-hl-p', 'main');
+    wrap.forEach(function (w) { w.setAttribute('data-hl-p', 'chain'); });
+    if (asTop) top.setAttribute('data-hl-p', 'top'); else { top.setAttribute('data-hl-p', 'root'); main.setAttribute('data-hl-p', 'main'); }
     rows.forEach(function (r) { r.setAttribute('data-hl-p', 'row'); });
     cols.forEach(function (c) {
       c.list.sort(function (a, b) { return a.getBoundingClientRect().top - b.getBoundingClientRect().top; });
@@ -4524,14 +5032,16 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
         });
         return;
       }
+      // a column that scrolls by itself is a pane as it stands
+      if (scrolls(host)) { host.setAttribute('data-hl-p', 'pane'); return; }
       // a column that already scrolls inside itself: stretch the boxes down to that scroller
       var node = host, scroller = null;
       host.setAttribute('data-hl-p', 'frame');
-      for (var d = 0; d < 12 && !scroller; d++) {
+      for (var d = 0; d < 24 && !scroller; d++) {
         var ks = [].filter.call(node.children, seen);
-        var auto = ks.filter(function (k) { return getComputedStyle(k).overflowY === 'auto'; }).sort(function (a, b) { return b.getBoundingClientRect().height - a.getBoundingClientRect().height; })[0];
+        var auto = ks.filter(scrolls).sort(function (a, b) { return b.getBoundingClientRect().height - a.getBoundingClientRect().height; })[0];
         if (auto) scroller = auto;
-        else if (ks.length === 1) { node = ks[0]; if (getComputedStyle(node).overflowY === 'auto') scroller = node; else node.setAttribute('data-hl-p', 'chain'); }
+        else if (ks.length === 1) { node = ks[0]; if (scrolls(node)) scroller = node; else node.setAttribute('data-hl-p', 'chain'); }
         else break;
       }
       if (scroller) scroller.setAttribute('data-hl-p', 'scroller'); else host.setAttribute('data-hl-p', 'pane');
@@ -4547,8 +5057,20 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     root.querySelectorAll('[data-hl-ph]').forEach(function (i) { i.remove(); });
     [root].concat([].slice.call(root.querySelectorAll('[data-hl-p]'))).forEach(function (n) { n.removeAttribute('data-hl-p'); });
   }
+  // Build the panes, then measure them at the shortened height. If any comes out too small to be useful (the design is not really
+  // an app layout, or its fixed parts leave no room), take the panes away again and let the design scroll as one.
+  function panesFit(el, v) {
+    var root = el.firstElementChild;
+    if (!setupPanes(root)) return false;
+    var cls = el.className, ht = el.style.height;
+    el.classList.add('hl-panes'); el.style.height = v + 'px';
+    var small = [].slice.call(root.querySelectorAll('[data-hl-p=main],[data-hl-p=top],[data-hl-p=pane],[data-hl-p=frame],[data-hl-p=scroller]')).some(function (n) { return n.clientHeight < v * .4; });
+    el.className = cls; el.style.height = ht;
+    if (small) { undoPanes(root); return false; }
+    return true;
+  }
   function pageHeight() {
-    var d = designs(), back = d.every(function (q) { return q.full; });
+    var d = designs(), back = d.every(function (q) { return q.full; }), whole = 0;
     closePop();
     change(function () {
       d.forEach(function (q) {
@@ -4559,9 +5081,10 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
         }
         if (q.full) return;
         var v = Math.round(q.w * Math.max(.4, Math.min(.75, innerHeight / innerWidth)));
-        if (v < q.h) { q.full = q.h; q.h = v; q.panes = !!el && setupPanes(el.firstElementChild); if (q.panes) syncNode(q); }
+        if (v < q.h) { q.full = q.h; q.h = v; q.panes = !!el && panesFit(el, v); if (q.panes) syncNode(q); else whole++; }
       });
     });
+    if (!back && whole) toast(whole === 1 ? 'Shortened. This design has no side-by-side columns to split, so it scrolls as one.' : 'Shortened. ' + whole + ' designs have no side-by-side columns to split, so they scroll as one.');
   }
 
   // right-click on the canvas: a menu for what is under the pointer
@@ -4587,7 +5110,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
 
   // paste from outside the lab: an image, HTML or plain text becomes a design on the page
   function sanitise(html, keepPages) {
-    var body = new DOMParser().parseFromString(html, 'text/html').body;
+    var body = new DOMParser().parseFromString(fixStyleQuotes(html), 'text/html').body;
     body.querySelectorAll('script,style,iframe' + (keepPages ? ':not([data-hl-page])' : '') + ',object,embed,link,meta,base,noscript,template').forEach(function (n) { n.remove(); });
     body.querySelectorAll('iframe').forEach(function (n) { n.setAttribute('sandbox', ''); });   // a whole-page copy: shown, never run
     body.querySelectorAll('*').forEach(function (el) {
@@ -4698,25 +5221,31 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     });
     toast(on ? 'Free move on. Drag it.' : 'Free move off. It stays where it is.');
   }
+  // the box a free part must stay inside: the fitted box it was pasted into, otherwise the element it sits in
+  function freeBox(n) { return n.closest('[data-hl-fit]') || n.parentElement; }
+  // move a free part back inside its box, on each axis: a part as wide as the box can only slide up and down.
+  // A part bigger than the box on an axis may slide but must still cover the box on that axis.
+  function keepIn(n, box) {
+    var a = n.getBoundingClientRect(), b = box.getBoundingClientRect();
+    var fx = n.offsetWidth ? a.width / n.offsetWidth : 1, fy = n.offsetHeight ? a.height / n.offsetHeight : 1;
+    function slack(start, size, bs, bsz) {
+      var lo = size <= bsz ? bs : bs + bsz - size, hi = size <= bsz ? bs + bsz - size : bs;
+      return Math.min(Math.max(start, lo), hi) - start;
+    }
+    var dx = slack(a.left, a.width, b.left, b.width), dy = slack(a.top, a.height, b.top, b.height);
+    if (Math.abs(dx) < .01 && Math.abs(dy) < .01) return;
+    var o = offsetOf(n);
+    setOffset(n, o.x + dx / fx, o.y + dy / fy);
+  }
   // drag the selected part, snapping its edges and centre to those of its container and of the whole design
   function freeDrag(e, p, n) {
-    var from = offsetOf(n), r = rectOf(n), moved = false, target = e.target;
-    var boxes = [elOf(p.id).firstElementChild, n.parentElement].map(rectOf);
+    var from = offsetOf(n), r = rectOf(n), moved = false, target = e.target, box = freeBox(n);
+    var boxes = [elOf(p.id).firstElementChild, box].map(rectOf);
     drag(e, function (dx, dy) {
       moved = true; guides = { x: [], y: [] };
-      if (view.snap === true) [['x', 'w'], ['y', 'h']].forEach(function (a) {
-        var ax = a[0], dim = a[1], d = ax === 'x' ? dx : dy, best = null, line = null;
-        boxes.forEach(function (b) {
-          [0, .5, 1].forEach(function (i) {
-            [0, .5, 1].forEach(function (j) {
-              var diff = b[ax] + b[dim] * j - (r[ax] + r[dim] * i + d);
-              if (Math.abs(diff) <= SNAP && (best === null || Math.abs(diff) < Math.abs(best))) { best = diff; line = b[ax] + b[dim] * j; }
-            });
-          });
-        });
-        if (best !== null) { guides[ax].push(line); if (ax === 'x') dx += best; else dy += best; }
-      });
-      setOffset(n, from.x + dx, from.y + dy); syncNode(p);
+      if (smartOn()) { var sg = smartSnap([r], boxes, dx, dy); dx = sg[0]; dy = sg[1]; }
+      var sx = n.offsetWidth ? r.w / n.offsetWidth : 1, sy = n.offsetHeight ? r.h / n.offsetHeight : 1; // the part may sit inside a scaled box
+      setOffset(n, from.x + dx / sx, from.y + dy / sy); keepIn(n, box); syncNode(p);
     });
     // a click that never moved still selects whatever was clicked inside it
     document.addEventListener('pointerup', function () {
@@ -4755,6 +5284,8 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     undo: function () { travel(undo, redo); }, redo: function () { travel(redo, undo); },
     paste: paste, copy: copy, del: del,
     codeMenu: function (el) { codeOpenId = sel.ids.length ? sel.ids[0] : null; toggleMenu('code', el, codeBody(), 280); },
+    styleOpen: function (el) { toggleMenu('style', el, styleBody(), 300); },
+    styleSet: function (el) { applyStyle(JSON.parse(el.dataset.set), true); },
     codeOpenItem: function (el) { codeOpenId = +el.dataset.v; pop.innerHTML = codeBody(); },
     codeZoomIn: function () { codeZoom = Math.min(400, codeZoom + 5); pop.innerHTML = codeBody(); },
     codeZoomOut: function () { codeZoom = Math.max(25, codeZoom - 5); pop.innerHTML = codeBody(); },
@@ -4844,13 +5375,42 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       });
       stage.scrollTop = stage.scrollHeight;
     },
-    view: function (el) { var k = el.dataset.key; if (k === 'snapOn') view.snap = view.snap ? false : true; else if (k === 'snapGrid') view.snap = view.snap === 'grid' ? true : 'grid'; else view[k] = !view[k]; render(); },
+    view: function (el) { var k = el.dataset.key; if (k === 'dims' && window.event && window.event.metaKey) { toggleMenu('dimopt', el, dimBody(), 280); return; } if (k === 'snapOn') view.snap = view.snap ? false : true; else if (k === 'snapGrid') view.snap = view.snap === 'grid' ? true : 'grid'; else view[k] = !view[k]; render(); },
     addBoxMenu: function (el) { toggleMenu('preset', el, '<span class="hl-pop-t">Box preset</span>' + items('addPick', PRESETS, null), 220); },
     addPick: function (el) { var prev = S.preset; S.preset = el.dataset.v; closePop(); A.addBox(); S.preset = prev; },
     presetMenu: function (el) { toggleMenu('preset', el, '<span class="hl-pop-t">Box preset</span>' + items('preset', PRESETS, S.preset), 220); },
     preset: function (el) { S.preset = el.dataset.v; closePop(); render(); },
     askClaude: function () { askShow(); },
-    claudeFns: function () { view.claude = !view.claude; render(); toast(view.claude ? 'Claude functions on.' : 'Claude functions off.'); },
+    claudeFns: function (el) {
+      if (window.event && window.event.metaKey) { toggleMenu('claudefns', el, claudeBody(), 300); return; }
+      view.claude = !view.claude; render(); toast(view.claude ? 'Claude functions on.' : 'Claude functions off.');
+    },
+    claudeDrop: function (el) {
+      var v = el.dataset.v;
+      closePop(); change(function () { view.dropMode = v; });
+      toast(v === 'row' ? 'Designs dropped on a row go into it.' : v === 'top' ? 'Designs dropped on a row stay on top.' : 'Dropped designs go into a row where you release them.');
+    },
+    claudeFill: function (el) {
+      var on = el.dataset.v === 'auto';
+      closePop();
+      change(function () {
+        view.fillAuto = on;
+        page().pieces.forEach(function (q) {
+          var d = q.kind === 'design' && elOf(q.id);
+          if (!d || !d.firstElementChild) return;
+          if (on && view.claude) { autoShare(d.firstElementChild); syncNode(q); }
+          else if (!on && clearAuto(d.firstElementChild)) syncNode(q);
+        });
+      });
+      toast(on ? 'Fill row: automatic.' : 'Fill row: press Fill.');
+    },
+    smartGuides: function () { view.smart = !view.smart; guides = { x: [], y: [] }; render(); toast(view.smart ? 'Smart guides on.' : 'Smart guides off.'); },
+    scaleDesign: function () {
+      var list = scaleTargets(); if (!list.length) return;
+      var on = !list.every(function (p) { return p.scale; });
+      change(function () { list.forEach(function (p) { p.scale = on; delete p.natW; delete p.natH; }); });
+      var n = list.length; toast(on ? (n === 1 ? 'The design now grows with its box.' : n + ' designs now grow with their boxes.') : (n === 1 ? 'The design keeps its own size in its box.' : n + ' designs keep their own size in their boxes.'));
+    },
     addMenu: function (el) { S.add.page = S.active; toggleMenu('add', el, addBody(), 360); },
     designList: function (el) { place(sub, el, items('pickDesign', S.lib.map(function (c) { return [c.id, libLabel(c)]; }), S.add.design), 330); },
     pageList: function (el) { place(sub, el, items('pickPage', S.pages.map(function (q) { return [String(q.id), q.name]; }), String(S.add.page)), 220); },
@@ -4901,6 +5461,22 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       if (r.left < s.left || r.right > s.right) stage.scrollLeft += r.left - s.left - 40;
       render();
     },
+    dimOpt: function (el) {
+      var o = dimOpt(), v = el.dataset.v;
+      if (v === 'reset') delete view.dimOpt;
+      else {
+        var p = v.split(':'), k = p[0], d = +p[1], m = /^p([gs])(\d)$/.exec(k);
+        if (m) { var pr = o.pairs[+m[2] - 1], f = m[1] === 'g' ? 'gap' : 'split'; pr[f] = Math.max(0, Math.min(m[1] === 'g' ? 60 : 100, pr[f] + d)); }
+        else if (k === 'line') o.line = Math.max(2, Math.min(30, o.line + d));
+        else o[k] = o[k] + d;
+      }
+      dimOpt(); pop.innerHTML = dimBody(); overlays(); keepState();
+    },
+    dimPick: function (el) {
+      var p = piece(+el.dataset.id); if (!p) return;
+      sel = { ids: [p.id], path: el.dataset.v ? el.dataset.v.split('.').map(Number) : null };
+      render();
+    },
     unitMenu: function (el) { toggleMenu('unit', el, items('unit', [['px', 'px'], ['pt', 'pt'], ['%', '% of page']], S.unit), 150); },
     unitSeg: function (el) {
       S.unit = el.dataset.v;
@@ -4933,6 +5509,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     cancel: closePop,
     lockNodeRatio: function () { var p = one(), n = node(); if (!p || !n) return; var r = rectOf(n); change(function () { if (n.hasAttribute('data-ratio')) n.removeAttribute('data-ratio'); else n.setAttribute('data-ratio', r.w / r.h); syncNode(p); }); },
     lockNode: function () { var p = one(), n = node(); if (!p || !n) return; change(function () { if (n.hasAttribute('data-locked')) n.removeAttribute('data-locked'); else n.setAttribute('data-locked', '1'); syncNode(p); }); },
+    fillRow: function () { var p = one(), n = node(); if (!p || !n) return; change(function () { var row = n.parentElement; if (n.hasAttribute('data-fill')) { n.removeAttribute('data-fill'); n.style.flex = ''; n.style.minWidth = ''; } else n.setAttribute('data-fill', ''); shareRow(row); syncNode(p); }); },
     hideNode: function () { var p = one(), n = node(); if (!p || !n) return; change(function () { n.style.visibility = n.style.visibility === 'hidden' ? '' : 'hidden'; syncNode(p); }); },
     resetSel: function () {
       var ids = sel.ids.slice();
@@ -4962,6 +5539,16 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     if (!/Menu$|List$/.test(act) && (!pop.contains(el) || openKey === 'canvas') && !sub.contains(el)) closePop();
     A[act](el);
   });
+  pop.addEventListener('input', function (e) {
+    var i = e.target.dataset && e.target.dataset.dimcol; if (i == null) return;
+    dimOpt().colours[+i] = e.target.value; overlays(); keepState();
+  });
+  // a dimension line or its number selects the part it measures. This runs in the capture phase, before the stage's own press
+  // handler, which would otherwise pick whatever is under the cursor; on press, not click, because the press redraws the overlay
+  document.addEventListener('pointerdown', function (e) {
+    var pk = e.target.closest && e.target.closest('.ov-pick');
+    if (pk && e.button === 0) { e.preventDefault(); e.stopPropagation(); A.dimPick(pk); }
+  }, true);
   document.addEventListener('pointerdown', function (e) {
     tip.hidden = true;
     if (!sub.hidden && !sub.contains(e.target) && !e.target.closest('[data-act$=List]')) closeSub();
@@ -4998,7 +5585,17 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       else if (f === 'minW') pg.minW = Math.max(40, num);
       else if (f === 'gap' || f === 'pad') p[f] = Math.max(0, num);
       else if (f === 'nw' || f === 'nh') { var nv = fromUnit(num, f.slice(1), n.parentElement ? rectOf(n.parentElement) : null), rr = parseFloat(n.getAttribute('data-ratio')); n.style[f === 'nw' ? 'width' : 'height'] = nv + 'px'; if (rr) n.style[f === 'nw' ? 'height' : 'width'] = (f === 'nw' ? nv / rr : nv * rr) + 'px'; syncNode(p); }
+      else if (f === 'nx' || f === 'ny' || f === 'nr' || f === 'nb') {
+        // moves the part by the difference, as a nudge (the same offset Free move uses), so what is around it does not move
+        var root = elOf(p.id).firstElementChild, rd = rectOf(root), r0 = rectOf(n), k = rd.w ? root.offsetWidth / rd.w : 1, o = offsetOf(n);
+        var horiz = f === 'nx' || f === 'nr', want = fromUnit(num, horiz ? 'x' : 'y', rd);
+        var cur = f === 'nx' ? r0.x - rd.x : f === 'ny' ? r0.y - rd.y : f === 'nr' ? r0.x - rd.x + r0.w : r0.y - rd.y + r0.h;
+        if (horiz) setOffset(n, o.x + (want - cur) * k, o.y); else setOffset(n, o.x, o.y + (want - cur) * k);
+        syncNode(p);
+      }
       else if (f === 'x' || f === 'y') p[f] = fromUnit(num, f);
+      else if (f === 'r') p.x = fromUnit(num, 'x') - p.w;
+      else if (f === 'b') p.y = fromUnit(num, 'y') - p.h;
       else {
         var s = Math.max(MIN, fromUnit(num, f)), r = p.w / p.h; p.sizing = 'fixed'; p[f] = s;
         if (p.lock) { if (f === 'w') p.h = s / r; else p.w = s * r; }
@@ -5012,36 +5609,62 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     function mv(ev) {
       var dx = (ev.clientX - sx) / scale, dy = (ev.clientY - sy) / scale;
       if (!moved && Math.abs(dx) + Math.abs(dy) < 3) return;
-      moved = true; move(dx, dy); paint(); renderCtx(); overlays();
+      moved = true; move(dx, dy, ev); paint(); renderCtx(); overlays();
     }
-    function up() {
+    function up(ev) {
       document.removeEventListener('pointermove', mv); document.removeEventListener('pointerup', up); document.removeEventListener('pointercancel', up);
       guides = { x: [], y: [] };
-      if (moved) { undo.push(before); redo = []; renderTop(); keepState(); }
+      var dropped = moved && done ? done(ev) : false;
+      if (moved) { undo.push(before); redo = []; if (dropped) render(); renderTop(); keepState(); }
+      else if (done) done(null);
       overlays();
     }
     document.addEventListener('pointermove', mv); document.addEventListener('pointerup', up); document.addEventListener('pointercancel', up);
   }
   function onGrid(v) { return Math.round(v / GAP) * GAP; }
-  function snapMove(ids, starts, dx, dy) {
-    guides = { x: [], y: [] };
-    var others = page().pieces.filter(function (q) { return ids.indexOf(q.id) < 0; });
-    ['x', 'y'].forEach(function (ax) {
-      var dim = ax === 'x' ? 'w' : 'h', d = ax === 'x' ? dx : dy, best = null, line = null;
-      starts.forEach(function (s) {
-        [0, s[dim] / 2, s[dim]].forEach(function (o) {
-          others.forEach(function (q) {
-            [q[ax], q[ax] + q[dim] / 2, q[ax] + q[dim]].forEach(function (t) {
-              var diff = t - (s[ax] + o + d);
-              if (Math.abs(diff) <= SNAP && (best === null || Math.abs(diff) < Math.abs(best))) { best = diff; line = t; }
-            });
-          });
-        });
-      });
-      if (best !== null) { guides[ax].push(line); if (ax === 'x') dx += best; else dy += best; }
+  // Smart guides: edges meet edges and centres meet centres. Within SNAP the moving rects jump onto the line, then a red line is drawn for everything that now lines up.
+  var ALIGN = [[0, 0], [0, 1], [1, 0], [1, 1], [.5, .5]];
+  function smartOn() { return view.snap === true || (view.smart && !view.snap); }
+  function smartSnap(movers, others, dx, dy) {
+    var d = [dx, dy];
+    ['x', 'y'].forEach(function (ax, k) {
+      var dim = ax === 'x' ? 'w' : 'h', best = null;
+      movers.forEach(function (s) { others.forEach(function (q) { ALIGN.forEach(function (m) {
+        var diff = q[ax] + q[dim] * m[1] - (s[ax] + s[dim] * m[0] + d[k]);
+        if (Math.abs(diff) <= SNAP && (best === null || Math.abs(diff) < Math.abs(best))) best = diff;
+      }); }); });
+      if (best !== null) d[k] += best;
     });
-    return [dx, dy];
+    smartLines(movers, others, d[0], d[1]);
+    return d;
   }
+  // red lines for every edge or centre of the moved rects that sits exactly on one of the others; each line runs from one item to the other
+  function smartLines(movers, others, dx, dy) {
+    guides = { x: [], y: [] };
+    [['x', 'y', 'w', 'h', dx, dy], ['y', 'x', 'h', 'w', dy, dx]].forEach(function (c) {
+      var ax = c[0], cr = c[1], dim = c[2], cdim = c[3], found = {};
+      movers.forEach(function (s0) {
+        var s = {}; s[ax] = s0[ax] + c[4]; s[cr] = s0[cr] + c[5]; s[dim] = s0[dim]; s[cdim] = s0[cdim];
+        others.forEach(function (q) { ALIGN.forEach(function (m) {
+          var at = q[ax] + q[dim] * m[1];
+          if (Math.abs(at - (s[ax] + s[dim] * m[0])) > .5) return;
+          var key = Math.round(at * 2), a = Math.min(s[cr], q[cr]), b = Math.max(s[cr] + s[cdim], q[cr] + q[cdim]);
+          if (!found[key]) found[key] = { p: at, a: a, b: b }; else { found[key].a = Math.min(found[key].a, a); found[key].b = Math.max(found[key].b, b); }
+        }); });
+      });
+      Object.keys(found).forEach(function (k) { guides[ax].push(found[k]); });
+    });
+  }
+  function snapMove(ids, starts, dx, dy) {
+    var others = page().pieces.filter(function (q) { return ids.indexOf(q.id) < 0 && !q.hidden; });
+    return smartSnap(starts, others, dx, dy);
+  }
+  // A link in a design is something to select; it only opens its page while Interact is on.
+  ['click', 'auxclick'].forEach(function (type) {
+    stage.addEventListener(type, function (e) {
+      if (!interacting() && e.target.closest && e.target.closest('.pc a, .pc area')) e.preventDefault();
+    }, true);
+  });
   stage.addEventListener('pointerdown', function (e) {
     if (e.button !== 0) return;
     if (editing) { if (editing.el.contains(e.target)) return; editing.end(true); }
@@ -5067,6 +5690,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     var h = e.target.dataset.handle;
     if (h) {
       var q = piece(+h), dir = e.target.dataset.dir || 'se', o0 = { x: q.x, y: q.y, w: q.w, h: q.h };
+      var rf = view.claude && q.kind === 'design' && dir.indexOf('e') >= 0 && cfRoot(q) ? cfReflow(cfRoot(q), q.id) : null;
       drag(e, function (dx, dy) {
         if (view.push) page().pieces.forEach(function (o) { if (o.pushHome) { o.x = o.pushHome.x; o.y = o.pushHome.y; delete o.pushHome; } });
         q.sizing = 'fixed';
@@ -5082,11 +5706,22 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
           if (dir.indexOf('s') >= 0) B = Math.max(onGrid(B), Math.ceil((T + MIN) / GAP) * GAP);
           if (dir.indexOf('n') >= 0) T = Math.min(onGrid(T), Math.floor((B - MIN) / GAP) * GAP);
         }
+        if (smartOn() && !rf && !q.lock) {
+          // the edges being dragged stop on edges and centres of the other items
+          var oth = page().pieces.filter(function (o) { return o.id !== q.id && !o.hidden; });
+          var pull = function (v, ax) { var dim = ax === 'x' ? 'w' : 'h', best = v, bd = SNAP + 1; oth.forEach(function (o) { [o[ax], o[ax] + o[dim] / 2, o[ax] + o[dim]].forEach(function (t) { if (Math.abs(t - v) <= SNAP && Math.abs(t - v) < bd) { best = t; bd = Math.abs(t - v); } }); }); return best; };
+          if (dir.indexOf('e') >= 0) R = Math.max(pull(R, 'x'), L + MIN);
+          if (dir.indexOf('w') >= 0) L = Math.min(pull(L, 'x'), R - MIN);
+          if (dir.indexOf('s') >= 0) B = Math.max(pull(B, 'y'), T + MIN);
+          if (dir.indexOf('n') >= 0) T = Math.min(pull(T, 'y'), B - MIN);
+          smartLines([{ x: L, y: T, w: R - L, h: B - T }], oth, 0, 0);
+        }
+        if (rf) { R = L + rf.fit(R - L).w; syncNode(q); }
         var nw = R - L, nh = B - T;
         if (q.lock) { if (dir === 'n' || dir === 's') nw = nh * o0.w / o0.h; else nh = nw * o0.h / o0.w; }
         q.x = dir.indexOf('w') >= 0 ? R - nw : L; q.y = dir.indexOf('n') >= 0 ? B - nh : T;
         q.w = nw; q.h = nh;
-        if (view.push && dir.indexOf('w') < 0 && dir.indexOf('n') < 0) pushResize(q, o0.w, o0.h);
+        if (view.push && dir.indexOf('w') < 0 && dir.indexOf('n') < 0) pushResize(q);
       });
       return;
     }
@@ -5104,6 +5739,8 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       withGroups([id]).forEach(function (g) { var at = sel.ids.indexOf(g); if (on && at < 0) sel.ids.push(g); if (!on && at >= 0) sel.ids.splice(at, 1); });
       sel.path = null; render(); return;
     }
+    var unit = e.target.closest('[data-hl-unit]');
+    if (unit && !cfBusy && sel.ids.length === 1 && sel.ids[0] === id && !piece(id).locked && !unit.closest('[data-locked]')) { sel.path = pathTo(id, unit); renderCtx(); overlays(); freeDrag(e, piece(id), unit); return; }
     var fn = node();
     if (view.claude && cfDown(e, id)) return;
     if (fn && sel.ids[0] === id && isFree(fn) && !fn.hasAttribute('data-locked') && !piece(id).locked && fn.contains(e.target)) { freeDrag(e, piece(id), fn); return; }
@@ -5114,25 +5751,27 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     if (!ids.length) return;
     ids.forEach(function (i) { delete piece(i).pushHome; });
     var starts = ids.map(function (i) { var p = piece(i); return { x: p.x, y: p.y, w: p.w, h: p.h }; });
-    drag(e, function (dx, dy) {
-      if (view.snap === true) { var s = snapMove(ids, starts, dx, dy); dx = s[0]; dy = s[1]; }
+    drag(e, function (dx, dy, ev) {
+      if (smartOn()) { var s = snapMove(ids, starts, dx, dy); dx = s[0]; dy = s[1]; }
       else if (view.snap === 'grid') {
         // the selection's top-left corner lands on a grid line; everything keeps its place relative to it
         var gx = Math.min.apply(null, starts.map(function (a) { return a.x; })), gy = Math.min.apply(null, starts.map(function (a) { return a.y; }));
         dx = onGrid(gx + dx) - gx; dy = onGrid(gy + dy) - gy;
       }
       ids.forEach(function (i, k) { var p = piece(i); p.x = starts[k].x + dx; p.y = starts[k].y + dy; });
-    });
+      dropPreview(ev, ids);
+    }, function (ev) { return dropDone(ev, ids); });
   });
   // Grown pieces push whatever they run into, to the right or below, and so on down the chain.
-  function pushResize(p, ow, oh) {
+  // pushes the pieces the resized design now runs into, down or right; a piece is only ever pushed by one above or left of it
+  function pushResize(p) {
     var queue = [p], guard = 0;
     while (queue.length && guard++ < 500) {
       var a = queue.shift();
       page().pieces.forEach(function (q) {
         if (q.id === p.id || q.id === a.id || q.hidden) return;
-        if (q.x < a.x + a.w && q.x + q.w > a.x && q.y >= p.y + oh - 1 && q.y < a.y + a.h + GAP) { q.pushHome = q.pushHome || { x: q.x, y: q.y }; q.y = a.y + a.h + GAP; queue.push(q); }
-        if (q.y < a.y + a.h && q.y + q.h > a.y && q.x >= p.x + ow - 1 && q.x < a.x + a.w + GAP) { q.pushHome = q.pushHome || { x: q.x, y: q.y }; q.x = a.x + a.w + GAP; queue.push(q); }
+        if (q.x < a.x + a.w && q.x + q.w > a.x && q.y >= Math.max(p.y, a.y) && q.y < a.y + a.h + GAP) { q.pushHome = q.pushHome || { x: q.x, y: q.y }; q.y = a.y + a.h + GAP; queue.push(q); }
+        if (q.y < a.y + a.h && q.y + q.h > a.y && q.x >= Math.max(p.x, a.x) && q.x < a.x + a.w + GAP) { q.pushHome = q.pushHome || { x: q.x, y: q.y }; q.x = a.x + a.w + GAP; queue.push(q); }
       });
     }
   }
@@ -5163,7 +5802,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   // everything under the pointer that can be picked, outermost first, inside the design
   function cfChain(p, t) {
     var root = cfRoot(p), list = [];
-    t = switchOf(t) || (t.closest && t.closest('svg')) || t;
+    t = (t.closest && t.closest('[data-hl-unit]')) || switchOf(t) || (t.closest && t.closest('svg')) || t;
     for (; t && t !== root && root.contains(t); t = t.parentElement) list.unshift(t);
     // a wrapper exactly the size of its only child is not a level of its own
     // nor is a single wrapper that fills the whole design
@@ -5185,6 +5824,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   }
   // a click goes one level deeper, or across to a neighbour
   function cfPick(p, target) {
+    cfBlock = null;
     var list = cfChain(p, target), cur = node(), next = list[0] || null;
     if (cur) {
       var i = list.indexOf(cur);
@@ -5247,11 +5887,12 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       if (cur) { sel.path = null; renderCtx(); overlays(); }
       if (p.locked) return true;
       var from = { x: p.x, y: p.y };
-      drag(e, function (dx, dy) {
-        if (view.snap === true) { var s = snapMove([id], [{ x: from.x, y: from.y, w: p.w, h: p.h }], dx, dy); dx = s[0]; dy = s[1]; }
+      drag(e, function (dx, dy, ev) {
+        if (smartOn()) { var s = snapMove([id], [{ x: from.x, y: from.y, w: p.w, h: p.h }], dx, dy); dx = s[0]; dy = s[1]; }
         else if (view.snap === 'grid') { dx = onGrid(from.x + dx) - from.x; dy = onGrid(from.y + dy) - from.y; }
         delete p.pushHome; p.x = from.x + dx; p.y = from.y + dy;
-      });
+        dropPreview(ev, [id]);
+      }, function (ev) { return dropDone(ev, [id]); });
       return true;
     }
     cfDrag(e, p, part, t);
@@ -5275,7 +5916,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
     return items.length < 2 ? !/grid/.test(cs.display) : items[1].getBoundingClientRect().top >= items[0].getBoundingClientRect().bottom - 1;
   }
   function cfDrag(e, p, n, target) {
-    var sx = e.clientX, sy = e.clientY, before = snapshot(), lifted = null, ready = 0, later = 0;
+    var sx = e.clientX, sy = e.clientY, before = snapshot(), lifted = null, ready = 0, later = 0, lastEv = null;
     var home = n.parentElement, after = n.nextSibling, style = n.getAttribute('style');
     var fixed = /absolute|fixed/.test(getComputedStyle(n).position) || cfLocked(p, n);
     function lift() {
@@ -5313,37 +5954,263 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
         if (fixed || Math.abs(ev.clientX - sx) + Math.abs(ev.clientY - sy) < 4) return;
         sel.path = pathTo(p.id, n); renderCtx(); overlays(); lift();
       }
+      lastEv = ev;
       lifted.el.style.left = (ev.clientX - lifted.x) + 'px'; lifted.el.style.top = (ev.clientY - lifted.y) + 'px';
+      if (cfOutside(p, ev)) { dropShow(view.claude ? dropAim(ev.clientX, ev.clientY, [p.id], ev.shiftKey, false) : null); return; }
+      dropClear();
       drop(ev.clientX, ev.clientY);
     }, function (cancelled) {
       if (!lifted) { if (!cancelled) cfPick(p, target); return; }
-      clearTimeout(later); lifted.el.remove(); ovl.style.visibility = '';
+      clearTimeout(later); lifted.el.remove(); ovl.style.visibility = ''; dropClear();
       if (style === null) n.removeAttribute('style'); else n.setAttribute('style', style);
+      if (!cancelled && lastEv && cfOutside(p, lastEv)) { home.insertBefore(n, after); cfOut(p, n, lastEv, lifted, before); return; }
       if (cancelled) home.insertBefore(n, after);
       if (n.parentElement !== home || n.nextSibling !== after) cfKeep(before, p, n);
       else { sel.path = pathTo(p.id, n); renderCtx(); overlays(); }
     });
   }
+  // ---------- drop into a row (Claude functions) ----------
+  // Dragging a whole design over another design's row, or pasting onto one, can put it in the row instead of on top.
+  // view.dropMode: 'where' (default: the gaps and outer edges of a row's items take it, the middle of an item does not), 'row' (always into the row), 'top' (never). Shift while dropping forces 'row'.
+  var dropBar = null;
+  function dropClear() { if (dropBar) { dropBar.remove(); dropBar = null; } }
+  function dropIsRow(c) {
+    if (!(c instanceof HTMLElement) || c.closest('button,a,label,select,svg,[data-locked]')) return false;
+    if (!/flex/.test(getComputedStyle(c).display)) return false;
+    for (var t = c.firstChild; t; t = t.nextSibling) if (t.nodeType === 3 && t.nodeValue.trim()) return false;   // it holds text itself: it is a label, not a row
+    var kids = cfFlows(c);
+    return !kids.length || kids.some(function (k) { return !/^(svg|img|span|i|b|em|strong|path)$/i.test(k.tagName); });
+  }
+  function dropAim(x, y, skip, shift, paste) {
+    var mode = shift ? 'row' : paste ? (view.dropMode === 'top' ? 'top' : 'row') : (view.dropMode || 'where');
+    if (mode === 'top') return null;
+    var rowsOnly = mode === 'where' || paste;
+    var w = toWorld({ clientX: x, clientY: y });
+    var q = page().pieces.filter(function (o) { return o.kind === 'design' && !o.hidden && !o.locked && skip.indexOf(o.id) < 0 && w.x >= o.x && w.x <= o.x + o.w && w.y >= o.y && w.y <= o.y + o.h; }).pop();
+    var root = q && cfRoot(q);
+    if (!root) return null;
+    var box = null;
+    [root].concat([].slice.call(root.querySelectorAll('*'))).forEach(function (c) {
+      if (!dropIsRow(c)) return;
+      var r = c.getBoundingClientRect();
+      if (x < r.left || x > r.right || y < r.top || y > r.bottom) return;
+      if (rowsOnly && cfColumn(c, cfFlows(c))) return;
+      box = c;
+    });
+    if (!box) return null;
+    var kids = cfFlows(box), col = cfColumn(box, kids), a = col ? y : x, over = null, next = null;
+    kids.forEach(function (k) {
+      var r = k.getBoundingClientRect(), lo = col ? r.top : r.left, hi = col ? r.bottom : r.right;
+      if (a >= lo && a <= hi) over = { k: k, t: (a - lo) / ((hi - lo) || 1) };
+    });
+    if (over && mode === 'where' && over.t >= .3 && over.t <= .7) return null;   // the middle of an item: on top
+    if (over) next = over.t < .5 ? over.k : (kids[kids.indexOf(over.k) + 1] || null);
+    else for (var i = 0; i < kids.length && !next; i++) {
+      var r = kids[i].getBoundingClientRect();
+      if (a < (col ? r.top + r.height / 2 : r.left + r.width / 2)) next = kids[i];
+    }
+    return { p: q, box: box, next: next, col: col };
+  }
+  function dropShow(s) {
+    if (!s) return dropClear();
+    if (!dropBar) {
+      dropBar = document.createElement('div'); dropBar.style.cssText = 'position:fixed;z-index:99999;pointer-events:none;left:0;top:0';
+      dropBar.innerHTML = '<div style="position:fixed;border:1.5px dashed #b4461f;border-radius:4px"></div><div style="position:fixed;background:#b4461f;border-radius:2px"></div>';
+      document.body.appendChild(dropBar);
+    }
+    var br = s.box.getBoundingClientRect(), kids = cfFlows(s.box), cs = getComputedStyle(s.box), gap = parseFloat(s.col ? cs.rowGap : cs.columnGap) || 0;
+    var o = dropBar.children[0], b = dropBar.children[1];
+    o.style.left = br.left + 'px'; o.style.top = br.top + 'px'; o.style.width = br.width + 'px'; o.style.height = br.height + 'px';
+    var rs = kids.map(function (k) { return k.getBoundingClientRect(); }), at;
+    if (s.col) {
+      at = s.next ? s.next.getBoundingClientRect().top - gap / 2 : rs.length ? rs[rs.length - 1].bottom + gap / 2 : br.top + br.height / 2;
+      var l = rs.length ? Math.min.apply(null, rs.map(function (r) { return r.left; })) : br.left, rr = rs.length ? Math.max.apply(null, rs.map(function (r) { return r.right; })) : br.right;
+      b.style.left = l + 'px'; b.style.width = (rr - l) + 'px'; b.style.top = (at - 1.5) + 'px'; b.style.height = '3px';
+    } else {
+      at = s.next ? s.next.getBoundingClientRect().left - gap / 2 : rs.length ? rs[rs.length - 1].right + gap / 2 : br.left + br.width / 2;
+      var t = rs.length ? Math.min.apply(null, rs.map(function (r) { return r.top; })) : br.top, bt = rs.length ? Math.max.apply(null, rs.map(function (r) { return r.bottom; })) : br.bottom;
+      b.style.top = t + 'px'; b.style.height = (bt - t) + 'px'; b.style.left = (at - 1.5) + 'px'; b.style.width = '3px';
+    }
+  }
+  // the design's html as one element ready to sit in a row
+  function dropMake(html, w, h) {
+    var t = document.createElement('div'); t.innerHTML = fixStyleQuotes(html);
+    var el = t.firstElementChild;
+    if (!el) return null;
+    ['position', 'left', 'top', 'right', 'bottom', 'zIndex', 'translate'].forEach(function (k) { el.style[k] = ''; });
+    el.removeAttribute('data-lab-free');
+    if (w) el.style.width = w + 'px';
+    if (h) el.style.height = h + 'px';
+    return el;
+  }
+  // put it in, and with Claude functions the row makes room: the items that already share the row (or all of them, if none did) and the new one share it equally
+  function dropPut(s, el) {
+    s.box.insertBefore(el, s.next);
+    if (s.col) return;
+    var kids = cfFlows(s.box);
+    var flex = kids.filter(function (k) { return k !== el && (k.hasAttribute('data-fill') || parseFloat(getComputedStyle(k).flexGrow) > 0); });
+    (flex.length ? flex.concat([el]) : kids.filter(function (k) { return k === el || cfShows(k); })).forEach(function (k) { k.setAttribute('data-fill', ''); });
+    shareRow(s.box);
+  }
+  function dropOne(q) { return q && q.kind === 'design' && !q.scale && !q.hidden && !q.locked && typeof q.html === 'string' && cfRoot(q); }
+  function dropPreview(ev, ids) {
+    if (!ev || !view.claude || ids.length !== 1 || !dropOne(piece(ids[0]))) return dropClear();
+    dropShow(dropAim(ev.clientX, ev.clientY, ids, ev.shiftKey, false));
+  }
+  function dropDone(ev, ids) {
+    dropClear();
+    if (!ev || ev.type !== 'pointerup' || !view.claude || ids.length !== 1) return false;
+    var q = piece(ids[0]);
+    if (!dropOne(q)) return false;
+    var s = dropAim(ev.clientX, ev.clientY, ids, ev.shiftKey, false);
+    if (!s) return false;
+    var live = cfRoot(q), el = dropMake(q.html, live.offsetWidth, live.offsetHeight);
+    if (!el) return false;
+    dropPut(s, el);
+    page().pieces.splice(page().pieces.indexOf(q), 1);
+    sel = { ids: [s.p.id], path: pathTo(s.p.id, el) };
+    syncNode(s.p); toast('Dropped into the row.');
+    return true;
+  }
+  function pasteIntoRow() {
+    if (!pointerAt || !clip) return false;
+    var html, w = 0, h = 0, it = clip.type === 'pieces' && clip.items.length === 1 ? clip.items[0] : null;
+    if (clip.type === 'node' && clip.solo) html = clip.solo;
+    else if (it && it.kind === 'design' && !it.scale && typeof it.html === 'string') { html = it.html; w = it.w; h = it.h; }
+    else return false;
+    var s = dropAim(pointerAt.cx, pointerAt.cy, [], false, true), el = s && dropMake(html, w, h);
+    if (!el) return false;
+    change(function () { dropPut(s, el); sel = { ids: [s.p.id], path: pathTo(s.p.id, el) }; syncNode(s.p); });
+    toast('Pasted into the row.');
+    return true;
+  }
+  // a part dropped outside its design leaves it: into another design's row if that is what is under it, otherwise onto the canvas as a design of its own
+  function cfOutside(p, ev) { var w = toWorld(ev); return w.x < p.x || w.x > p.x + p.w || w.y < p.y || w.y > p.y + p.h; }
+  function cfOut(p, n, ev, lifted, before) {
+    var el = dropMake(n.outerHTML, n.offsetWidth, n.offsetHeight);
+    if (!el) { sel.path = pathTo(p.id, n); renderCtx(); overlays(); return; }
+    el.removeAttribute('data-fill'); el.style.flex = ''; el.style.margin = ''; el.style.minWidth = '';
+    var s = view.claude ? dropAim(ev.clientX, ev.clientY, [p.id], ev.shiftKey, false) : null, w = n.offsetWidth, h = n.offsetHeight;
+    var label = ((n.textContent || '').trim().slice(0, 24)) || 'Part';
+    n.remove();
+    undo.push(before); if (undo.length > 80) undo.shift(); redo = [];
+    if (s) { dropPut(s, el); sel = { ids: [s.p.id], path: pathTo(s.p.id, el) }; syncNode(s.p); toast('Moved into the row.'); }
+    else {
+      var at = toWorld({ clientX: ev.clientX - lifted.x, clientY: ev.clientY - lifted.y });
+      var q = { id: S.next++, kind: 'design', name: label, x: Math.max(0, Math.round(at.x)), y: Math.max(0, Math.round(at.y)), w: w, h: h, html: el.outerHTML, comp: null };
+      page().pieces.push(q); sel = { ids: [q.id], path: null }; toast('Dragged out as its own design.');
+    }
+    syncNode(p); render();
+  }
   function cfCanSize(p, n) { return n instanceof HTMLElement && !cfLocked(p, n) && getComputedStyle(n).display !== 'inline'; }
+  // ---------- reflow resize (Claude functions): the edge moves and the box shrinks with it ----------
+  // Only the room inside the box goes. Empty boxes (no text, fill, border, shadow or picture) give way when they can:
+  // a flexible one shrinks, so what sits to its right moves left and keeps its size. A fixed empty box cannot give way:
+  // the edge stops there and that box is outlined red, to be deleted or left. Nothing outside the box moves.
+  var cfBlock = null; // { id, path } of the empty box that stopped the last shrink
+  function cfBlockEl() {
+    if (!cfBlock) return null;
+    var el = elOf(cfBlock.id);
+    for (var s = 0; s < cfBlock.path.length && el; s++) {
+      var st = cfBlock.path[s]; el = el.children[st.i];
+      if (el && el.tagName !== st.tag) el = null;   // the boxes have moved since: show nothing rather than the wrong one
+    }
+    return el || null;
+  }
+  function cfShows(k) {
+    if ((k.textContent || '').trim()) return true;
+    return [k].concat([].slice.call(k.querySelectorAll('*'))).some(function (el) {
+      if (/^(img|svg|canvas|video|iframe|input|select|textarea|button|hr)$/i.test(el.tagName)) return true;
+      var cs = getComputedStyle(el);
+      // things drawn without a box of their own: generated content, outlines, filters
+      if (['::before', '::after'].some(function (ps) { var c = getComputedStyle(el, ps).content; return c && c !== 'none' && c !== 'normal'; })) return true;
+      if (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) return true;
+      if (cs.filter !== 'none' || cs.backdropFilter !== 'none' || cs.maskImage !== 'none') return true;
+      return cs.backgroundImage !== 'none' || !/^(transparent|rgba\(0, 0, 0, 0\))$/.test(cs.backgroundColor) || cs.boxShadow !== 'none' ||
+        ['Top', 'Right', 'Bottom', 'Left'].some(function (s) { return parseFloat(cs['border' + s + 'Width']) > 0 && cs['border' + s + 'Style'] !== 'none'; });
+    });
+  }
+  function cfInFlow(el) { var cs = getComputedStyle(el); return cs.display !== 'none' && cs.position !== 'absolute' && cs.position !== 'fixed'; }
+  // C is the box being resized. Returns { fit(width), restore() }: fit lays the box out at the width asked for,
+  // or at the nearest wider width the empty boxes allow; restore() puts back the styles from before the drag.
+  function cfReflow(C, id) {
+    cfBlock = null;
+    var list = [C].concat([].slice.call(C.querySelectorAll('*'))).filter(function (el) { return el instanceof HTMLElement; });
+    var saved = list.map(function (el) { return { el: el, css: el.getAttribute('style') }; });
+    var rows = list.filter(function (el) { var cs = getComputedStyle(el); return el.children.length && /flex/.test(cs.display) && /^row/.test(cs.flexDirection); });
+    var w0 = rectOf(C).w;
+    function restore() { saved.forEach(function (s) { if (s.css === null) s.el.removeAttribute('style'); else s.el.setAttribute('style', s.css); }); }
+    // one try at a width: every row keeps its items at their current sizes, empty flexible boxes are the only ones that give
+    function layout(w) {
+      restore();
+      // block-level boxes that fill the old width (the row inside the design, for example) follow the new edge
+      var fillGap = [];   // how far short of the box's width each following box stops (margins, borders), so it keeps that gap
+      var fills = list.filter(function (el) {
+        if (el === C || !el.parentElement || /flex|grid/.test(getComputedStyle(el.parentElement).display)) return false;
+        var cs = getComputedStyle(el);
+        if (cs.position === 'absolute' || cs.position === 'fixed') return false;
+        var same = Math.abs(rectOf(el).w - w0) < 1;
+        if (!same) {
+          // a box with its own width that fills its parent's inside (past its margins) follows it too
+          var pc = getComputedStyle(el.parentElement), inner = el.parentElement.clientWidth - parseFloat(pc.paddingLeft) - parseFloat(pc.paddingRight);
+          same = inner > 0 && /px$/.test(el.style.width || '') && Math.abs(rectOf(el).w + parseFloat(cs.marginLeft) + parseFloat(cs.marginRight) - inner) < 1;
+        }
+        if (same) fillGap.push(w0 - rectOf(el).w);
+        return same;
+      });
+      var plan = rows.map(function (E) {
+        return [].filter.call(E.children, cfInFlow).map(function (k) {
+          return { k: k, w: rectOf(k).w, shows: cfShows(k), grow: parseFloat(getComputedStyle(k).flexGrow) > 0 };
+        });
+      });
+      fills.forEach(function (el, i) { el.style.boxSizing = 'border-box'; el.style.width = Math.max(0, w - fillGap[i]) + 'px'; });
+      C.style.boxSizing = 'border-box'; C.style.width = w + 'px';
+      if (C.parentElement && /flex/.test(getComputedStyle(C.parentElement).display)) C.style.flex = 'none';
+      plan.forEach(function (items) {
+        items.forEach(function (it) {
+          if (!it.shows && it.grow) it.k.style.minWidth = '0';
+          else { it.k.style.boxSizing = 'border-box'; it.k.style.flex = 'none'; it.k.style.width = it.w + 'px'; }
+        });
+      });
+      var worst = { d: 0, blocker: null };
+      rows.forEach(function (E) {
+        var er = rectOf(E), cs = getComputedStyle(E);
+        var right = er.x + er.w - parseFloat(cs.paddingRight) - parseFloat(cs.borderRightWidth);
+        var items = [].filter.call(E.children, cfInFlow), over = 0, first = -1;
+        items.forEach(function (k, i) { var r = rectOf(k), o = r.x + r.w - right; if (o > .5 && first < 0) first = i; over = Math.max(over, o); });
+        if (over > .5 && over > worst.d) {
+          var blocker = null;
+          items.slice(0, first).forEach(function (k) { if (!cfShows(k) && parseFloat(getComputedStyle(k).flexGrow) <= 0 && rectOf(k).w > 0) blocker = k; });
+          worst = { d: over, blocker: blocker };
+        }
+      });
+      return worst;
+    }
+    function fit(want) {
+      var first = layout(want), w = want, r = first;
+      for (var i = 0; r.d > .5 && i < 12; i++) { w += r.d; r = layout(w); }
+      if (r.d > .5) { w = w0; layout(w0); }
+      var stopped = w > want + .5, root = elOf(id), path = [];
+      for (var b = first.blocker; stopped && b && b !== root; b = b.parentElement) path.unshift({ i: [].indexOf.call(b.parentElement.children, b), tag: b.tagName });
+      cfBlock = stopped && first.blocker ? { id: id, path: path } : null;
+      return { w: w, stopped: stopped };
+    }
+    return { fit: fit, restore: restore };
+  }
   function cfResize(e) {
     var p = one(), n = node(); if (!p || !n || cfBusy) return;
     var edge = e.target.dataset.cf, sx = e.clientX, sy = e.clientY, before = snapshot(), moved = false;
     var style = n.getAttribute('style'), box = n.parentElement, w0 = n.offsetWidth, h0 = n.offsetHeight, ratio = parseFloat(n.getAttribute('data-ratio'));
-    var over = box.scrollWidth - box.clientWidth;
+    var wide = edge.indexOf('e') >= 0, tall = edge.indexOf('s') >= 0, rf = wide ? cfReflow(n, p.id) : null;
     cfTrack(e, function (ev) {
       var dx = (ev.clientX - sx) / scale, dy = (ev.clientY - sy) / scale;
       if (!moved && Math.abs(dx) + Math.abs(dy) < 2) return;
       moved = true;
-      var wide = edge.indexOf('e') >= 0, tall = edge.indexOf('s') >= 0, bs = getComputedStyle(box);
-      n.style.boxSizing = 'border-box';
+      var bs = getComputedStyle(box);
       if (wide || /column/.test(bs.flexDirection)) n.style.flex = 'none';
       if (wide) {
         var room = box.clientWidth - parseFloat(bs.paddingLeft) - parseFloat(bs.paddingRight);
-        var w = Math.round(Math.max(8, Math.min(Math.max(room, w0), w0 + dx)));
-        n.style.width = w + 'px';
-        // neighbours give way as far as they can, then it stops
-        var extra = box.scrollWidth - box.clientWidth - over;
-        if (extra > 0) n.style.width = Math.max(8, w - extra) + 'px';
+        rf.fit(Math.round(Math.max(8, Math.min(Math.max(room, w0), w0 + dx))));
         if (ratio) n.style.height = Math.round(n.offsetWidth / ratio) + 'px';
       }
       if (tall && !(ratio && wide)) {
@@ -5353,7 +6220,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
       overlays();
     }, function (cancelled) {
       if (!moved) return;
-      if (cancelled) { if (style === null) n.removeAttribute('style'); else n.setAttribute('style', style); overlays(); }
+      if (cancelled) { if (wide) rf.restore(); if (style === null) n.removeAttribute('style'); else n.setAttribute('style', style); cfBlock = null; overlays(); }
       else cfKeep(before, p, n);
     });
   }
@@ -6824,7 +7691,7 @@ html[data-fs=f] .live .hl-ctx .hl-btn.hl-parts-btn{height:36px;min-height:36px;b
   }).then(function (got) {
     if (isTemplate()) { kept = projectText(); render(); return; }
     var r = got.r, saved = r[0];
-    if (saved) { S = saved.S; view = saved.view; sel = { ids: saved.sel, path: null }; }
+    if (saved) { S = saved.S; view = saved.view; if (view.smart === undefined) view.smart = true; sel = { ids: saved.sel, path: null }; }
     undo = r[1]; redo = r[2];
     // Work taken over from the shared copy is written out in full under this file's own name.
     lastU = got.adopted ? [] : undo.slice(); lastR = got.adopted ? [] : redo.slice();
